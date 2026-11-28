@@ -3,8 +3,8 @@
   "publication_state": "VERIFIED_PAPER_LEDGER_EXPORT",
   "source": "BO_BET_APPEND_ONLY_LEDGER",
   "model_version": "ridge_poisson_api_silver_v1",
-  "fixtures_snapshot_at_utc": "2026-11-24T05:30:11.649914+00:00",
-  "exported_at_utc": "2026-11-24T06:01:44.439361+00:00",
+  "fixtures_snapshot_at_utc": "2026-11-28T18:45:00.977128+00:00",
+  "exported_at_utc": "2026-11-28T19:13:34.325848+00:00",
   "forecasts": [
     {
       "fixture_id": "api-football:fixture:1575221",
@@ -4099,6 +4099,1182 @@
       "expected_goals": [
         0.9739606513992517,
         1.7370091122743267
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557491",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-01T20:00:00+00:00",
+      "record_sha256": "6194e63baf528271ad72381fb2ab26adfb89059bf8f8c7a6d33bfb046f04a98e",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.561892241907683,
+        0.2133144253110923,
+        0.2247933327812252
+      ],
+      "expected_goals": [
+        2.0308711282818184,
+        1.2169298157081692
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1570561",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-02T18:00:00+00:00",
+      "record_sha256": "0601ad22108abee0180a23de8a75108191342ea93d145463aef1ac4e7d9821ac",
+      "source_snapshot_id": "fec768a40dca4ec5b3476665e830f701",
+      "source_sha256": "fd055b6b182ba85cb3c71c1d3572587b894f66842fe3481832c5555137a58119",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.20963170470835116,
+        0.22894582819065312,
+        0.5614224671009955
+      ],
+      "expected_goals": [
+        1.0187249997980063,
+        1.8194127012794403
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557490",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-02T19:30:00+00:00",
+      "record_sha256": "63dd21815be59e76f20af9f6f70bd96c2cd16dab5ec0cd90aa6225a69c8566e8",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.5462503038934748,
+        0.22330598560305318,
+        0.23044371050347212
+      ],
+      "expected_goals": [
+        1.8988123901905523,
+        1.1592351028073866
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557492",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-02T19:30:00+00:00",
+      "record_sha256": "6a8be0b72f74f5f80531044871c68ccd5c3ad56afeefe2a0c53caf2434346240",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.44325283782969566,
+        0.2814377287649486,
+        0.2753094334053556
+      ],
+      "expected_goals": [
+        1.2988620653484062,
+        0.9597288150537499
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557493",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-02T19:30:00+00:00",
+      "record_sha256": "da9163314e63c8de1e9d628d24abf1a6f18b8c575a5a25cec0675020ea446ba1",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.6322141689497871,
+        0.21538302968885112,
+        0.15240280136136228
+      ],
+      "expected_goals": [
+        1.902456723948455,
+        0.806910782281019
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557494",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-02T19:30:00+00:00",
+      "record_sha256": "e845684af87d831cd3a8140475d42bcc03cc103a79a50e58dd79fea5c7222b82",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.6355971379497097,
+        0.2074461884320009,
+        0.1569566736182899
+      ],
+      "expected_goals": [
+        2.0047346035687252,
+        0.8803379846164474
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557487",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-02T20:15:00+00:00",
+      "record_sha256": "84e8e474943ff31f1a63065ba743d58a487dcb8cea95855cff8b9ab2c27c534f",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.4909780829619329,
+        0.2591841099466874,
+        0.24983780709137954
+      ],
+      "expected_goals": [
+        1.507498022861077,
+        0.9955092292515083
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557488",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-02T20:15:00+00:00",
+      "record_sha256": "6749aab4335bc969b1d09c82dccc5ad0c7e17e129c512062e0a9a1276a2f587b",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.40525059804514785,
+        0.2441453011119916,
+        0.35060410084286087
+      ],
+      "expected_goals": [
+        1.5441038394050424,
+        1.4204428212197766
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557489",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-02T20:15:00+00:00",
+      "record_sha256": "826ad8359f40a02be08509425fd5f6cedbd608544f0ccf3f08d225278b32ceb5",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.20091729322316756,
+        0.23313485251782612,
+        0.5659478542590058
+      ],
+      "expected_goals": [
+        0.9510541053972319,
+        1.7676662597022914
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557495",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-02T20:15:00+00:00",
+      "record_sha256": "f84202d642332141b2fb0ce0a4242c75332d35c60e848221035afcc35aae2b4c",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.5074390900686753,
+        0.22337749830560394,
+        0.26918341162572046
+      ],
+      "expected_goals": [
+        1.9016011464760476,
+        1.3344046117182178
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1570555",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-02T20:30:00+00:00",
+      "record_sha256": "dcde9d5459d4a412fd0aa09b8db51a906aaf98ffe64e3c04d302e8e1a7168628",
+      "source_snapshot_id": "fec768a40dca4ec5b3476665e830f701",
+      "source_sha256": "fd055b6b182ba85cb3c71c1d3572587b894f66842fe3481832c5555137a58119",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.5851503650154453,
+        0.20143009972467185,
+        0.21341953525988253
+      ],
+      "expected_goals": [
+        2.198122292481791,
+        1.268010495424878
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557496",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-03T20:00:00+00:00",
+      "record_sha256": "8c76982f92d8299f73f6041977f062da148eb9c631b08a8a3758134532e4bf27",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.4566886159269848,
+        0.24262681809289874,
+        0.30068456598011606
+      ],
+      "expected_goals": [
+        1.635720335398022,
+        1.2835925474165526
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1584488",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-04T17:00:00+00:00",
+      "record_sha256": "61254506838254d797b82029594dcf74fb87161d5c1cde41023bd33e34d465f2",
+      "source_snapshot_id": "0f9c941b2df9425282bf277527e62a1a",
+      "source_sha256": "80f4f5ae596bdeb53fbc520763d4dc6a9ab1510c26cac237ddc0bd4639f30e58",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.7928001920207886,
+        0.13058735041189692,
+        0.07661245756731436
+      ],
+      "expected_goals": [
+        2.8107907802252896,
+        0.7819013151739429
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1552250",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-04T19:00:00+00:00",
+      "record_sha256": "205946222d8f26a4be2de88c8532fe7c8944170aed2f6641bbce7ff825e9400e",
+      "source_snapshot_id": "1a6e71cfaa9046bc9f2c97f23d14a20b",
+      "source_sha256": "a61cc96c1a01f1d7cba37e049052af8b77a8857e287817f999cf900ce2b7828f",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.4195130534183799,
+        0.24631065117404966,
+        0.33417629540757016
+      ],
+      "expected_goals": [
+        1.5477205311036182,
+        1.3562162365233885
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1575239",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-04T19:30:00+00:00",
+      "record_sha256": "84939011f65ebaddfedb7fe0cb8b10482a48476f7e2b05760e7778308de3c50d",
+      "source_snapshot_id": "ea312bb41ed84d9aa22bf6acee6cfd73",
+      "source_sha256": "fbb121b038d252728d31a14d8a8e20dc09758e15a2efe732a2086dd69da97cd9",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.8256314507207075,
+        0.11605815152601923,
+        0.05831039775327304
+      ],
+      "expected_goals": [
+        2.8960387895195936,
+        0.6679610495867081
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1550218",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-04T19:45:00+00:00",
+      "record_sha256": "fe9f15e1bdfb609adaf88beffb6b645774a108f5c22e2b68d8534bf46b73b295",
+      "source_snapshot_id": "24bbd7e1a572415ebb085aee266d7b60",
+      "source_sha256": "b8b97d6088e46b86ba99efbfec54c7aec9dc32cb6dd898ca88e64fc3d6d04fab",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.3148287564491111,
+        0.26815954025475547,
+        0.4170117032961333
+      ],
+      "expected_goals": [
+        1.1424752148122894,
+        1.357283190060019
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1552844",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-04T19:45:00+00:00",
+      "record_sha256": "f6caac80e7b33d42bf99e725833972e31778c0650edcec23291f99208e248cbb",
+      "source_snapshot_id": "e1ab32069e744c2bb780e1e92cd59250",
+      "source_sha256": "a7109ffcf8e05006322d5c2ca770b041c441d1faba29945f92d3d3945bf171c1",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.19363555933524512,
+        0.21403422829006927,
+        0.5923302123746855
+      ],
+      "expected_goals": [
+        1.0441345552641226,
+        1.9864078334738016
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1563307",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-04T20:00:00+00:00",
+      "record_sha256": "060b9ccd217a2adae45eacb85a76da19a68c61dce582e5dc58728e078318c2ae",
+      "source_snapshot_id": "531d15e098974c5688d31c0012dd0f96",
+      "source_sha256": "adc5661e0b42c170e55d992f2a475290c822bdeed8e76c0c2acce0f9ef37fef6",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.43781641366734003,
+        0.2272391631917034,
+        0.33494442314095674
+      ],
+      "expected_goals": [
+        1.7894804718108013,
+        1.5436753701011725
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1570473",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-04T20:00:00+00:00",
+      "record_sha256": "31e985f32afe702013984e52ac79f13f2f05afde2e87fecb959a70ade42db2c0",
+      "source_snapshot_id": "fec768a40dca4ec5b3476665e830f701",
+      "source_sha256": "fd055b6b182ba85cb3c71c1d3572587b894f66842fe3481832c5555137a58119",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.423577837106621,
+        0.2909349143476651,
+        0.28548724854571367
+      ],
+      "expected_goals": [
+        1.2162031020435566,
+        0.9430761339706063
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1575562",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-04T20:15:00+00:00",
+      "record_sha256": "3a16396d5b2d4fe7e8408886efd019b718846f6b74b80d912178eb438eadaea7",
+      "source_snapshot_id": "1b48c77868054f989d6478b963d3927d",
+      "source_sha256": "9b9c4672a7aa43cbb1f0a6afd6a596af4747715ed51093244f25d1d9552d1efc",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.9119563001129444,
+        0.06121849200876244,
+        0.02682520787829327
+      ],
+      "expected_goals": [
+        3.8783122029514763,
+        0.6564496949750279
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1584491",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T10:30:00+00:00",
+      "record_sha256": "dc8816046e686d37f5b4b53eecb78511029da1b4e0ad06cee2caf724c5d1ce51",
+      "source_snapshot_id": "0f9c941b2df9425282bf277527e62a1a",
+      "source_sha256": "80f4f5ae596bdeb53fbc520763d4dc6a9ab1510c26cac237ddc0bd4639f30e58",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.4433956703618704,
+        0.2663778102277045,
+        0.29022651941042527
+      ],
+      "expected_goals": [
+        1.406263570842898,
+        1.0839922309149077
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557500",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "record_sha256": "852fd8f53783f24e2fb24b6b3bebd980bc0516bb86347d4f4375ab0f0e6071c4",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.3317282337712197,
+        0.22815703328472636,
+        0.44011473294405395
+      ],
+      "expected_goals": [
+        1.523191986311978,
+        1.781218918390198
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1563299",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "record_sha256": "9874bce80dbae00a9d9165f5e1382e00ec945ee53af3438e27e2c5defd603ad2",
+      "source_snapshot_id": "531d15e098974c5688d31c0012dd0f96",
+      "source_sha256": "adc5661e0b42c170e55d992f2a475290c822bdeed8e76c0c2acce0f9ef37fef6",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.37877418567311893,
+        0.25198444200051745,
+        0.36924137232636384
+      ],
+      "expected_goals": [
+        1.4183057205458165,
+        1.3972352169737108
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1563300",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "record_sha256": "8f45727365add17039f66d812a50b8c27cae81f0decc3c7e0fbcbd7110f31b10",
+      "source_snapshot_id": "531d15e098974c5688d31c0012dd0f96",
+      "source_sha256": "adc5661e0b42c170e55d992f2a475290c822bdeed8e76c0c2acce0f9ef37fef6",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.42974679553011963,
+        0.27337410335425216,
+        0.2968791011156282
+      ],
+      "expected_goals": [
+        1.3372589452480583,
+        1.0624542789726354
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1563304",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "record_sha256": "9d2aff30a1aad5c4c0c2851c161fcbb4e82839df2ed33c270dc0c7d10b838e6d",
+      "source_snapshot_id": "531d15e098974c5688d31c0012dd0f96",
+      "source_sha256": "adc5661e0b42c170e55d992f2a475290c822bdeed8e76c0c2acce0f9ef37fef6",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.5602817593244319,
+        0.23309062648499643,
+        0.20662761419057157
+      ],
+      "expected_goals": [
+        1.771363488297035,
+        0.9776696407329162
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1563309",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "record_sha256": "c4beb8e5f10c69cf669e2c97928689edc45acbf4413025e25b254a0d739fff0a",
+      "source_snapshot_id": "531d15e098974c5688d31c0012dd0f96",
+      "source_sha256": "adc5661e0b42c170e55d992f2a475290c822bdeed8e76c0c2acce0f9ef37fef6",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.38497682573654013,
+        0.28702687458282045,
+        0.32799629968063904
+      ],
+      "expected_goals": [
+        1.1807743323217155,
+        1.0664942433728477
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1570479",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T13:00:00+00:00",
+      "record_sha256": "9f07029797ae6971fbfb048477b89fb8a0c534cab63cf98f4d6814e439ab37b7",
+      "source_snapshot_id": "fec768a40dca4ec5b3476665e830f701",
+      "source_sha256": "fd055b6b182ba85cb3c71c1d3572587b894f66842fe3481832c5555137a58119",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.41220189164900134,
+        0.22459588679255507,
+        0.3632022215584434
+      ],
+      "expected_goals": [
+        1.778970324458899,
+        1.660407292688273
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1584484",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T13:00:00+00:00",
+      "record_sha256": "22e4a43282af79c1842fe6627582e01cfb95fff1b63a3417aeb1ef297b072b1f",
+      "source_snapshot_id": "0f9c941b2df9425282bf277527e62a1a",
+      "source_sha256": "80f4f5ae596bdeb53fbc520763d4dc6a9ab1510c26cac237ddc0bd4639f30e58",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.6304584123760378,
+        0.1936825059640089,
+        0.17585908165995298
+      ],
+      "expected_goals": [
+        2.2432458576697396,
+        1.1053616071328212
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1550224",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T14:00:00+00:00",
+      "record_sha256": "a0e00d120c22d01bc37d6c64476f2b4588008a41369c3696eb9d2e1106a0cd33",
+      "source_snapshot_id": "24bbd7e1a572415ebb085aee266d7b60",
+      "source_sha256": "b8b97d6088e46b86ba99efbfec54c7aec9dc32cb6dd898ca88e64fc3d6d04fab",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.1864799482591504,
+        0.2328913764371365,
+        0.580628675303713
+      ],
+      "expected_goals": [
+        0.884856686072711,
+        1.7600224612830295
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1575240",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "record_sha256": "685a49b5eb8d364f855b6fd4fb0197a5082a947fb19a678dfce98a26ecfd5af9",
+      "source_snapshot_id": "ea312bb41ed84d9aa22bf6acee6cfd73",
+      "source_sha256": "fbb121b038d252728d31a14d8a8e20dc09758e15a2efe732a2086dd69da97cd9",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.6031345396129716,
+        0.20835811482553848,
+        0.1885073455614898
+      ],
+      "expected_goals": [
+        2.0544672060983244,
+        1.0593078843224977
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1575241",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "record_sha256": "dae1c79c575dcad988894f81c48a34aed70a2e8542fb1cc4685f69d7d6628cda",
+      "source_snapshot_id": "ea312bb41ed84d9aa22bf6acee6cfd73",
+      "source_sha256": "fbb121b038d252728d31a14d8a8e20dc09758e15a2efe732a2086dd69da97cd9",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.7318666156201723,
+        0.15186641753283636,
+        0.11626696684699088
+      ],
+      "expected_goals": [
+        2.726132394505451,
+        1.0223459817625447
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1575242",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "record_sha256": "bb3a8b65e6ea65fb13b767244a1e2ee94b0f4845c15ffe25b7d36957747da410",
+      "source_snapshot_id": "ea312bb41ed84d9aa22bf6acee6cfd73",
+      "source_sha256": "fbb121b038d252728d31a14d8a8e20dc09758e15a2efe732a2086dd69da97cd9",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.45478739555304704,
+        0.22388359547613307,
+        0.32132900897081945
+      ],
+      "expected_goals": [
+        1.8564892270210762,
+        1.5346014252113451
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1575244",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "record_sha256": "41bf4619bc4261e1ab921563c4736bf09528bf9f9a886d5eb942c56567735248",
+      "source_snapshot_id": "ea312bb41ed84d9aa22bf6acee6cfd73",
+      "source_sha256": "fbb121b038d252728d31a14d8a8e20dc09758e15a2efe732a2086dd69da97cd9",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.4958958346336991,
+        0.24614857309108595,
+        0.25795559227521514
+      ],
+      "expected_goals": [
+        1.630727296159896,
+        1.1054772915340978
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1575245",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "record_sha256": "61e1e124809fc7eb734fae32b6f55f3d16edc8bc1e43e234d7d87ec9836ad560",
+      "source_snapshot_id": "ea312bb41ed84d9aa22bf6acee6cfd73",
+      "source_sha256": "fbb121b038d252728d31a14d8a8e20dc09758e15a2efe732a2086dd69da97cd9",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.40808660549707576,
+        0.2723110108671323,
+        0.3196023836357922
+      ],
+      "expected_goals": [
+        1.3134486902296485,
+        1.1293765465616972
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557497",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "record_sha256": "8283f7df3d082900c5e2b8e340d2362fb467ad90d7e978c9511820b718a206f8",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.5215129737000564,
+        0.2340430563187335,
+        0.2444439699812096
+      ],
+      "expected_goals": [
+        1.769284421414179,
+        1.138192395566175
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557498",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "record_sha256": "f82ad530ba7aebc360a6a09caf1f9ebb85b8b4782638bb5d123e20417cd63621",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.4041557388182426,
+        0.27531214445026553,
+        0.32053211673149207
+      ],
+      "expected_goals": [
+        1.2864430734994046,
+        1.113822717273741
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557502",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "record_sha256": "41fc71d9f7baaad1bb32e56991a052437ae3960df088441084cda13d686f371d",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.6390112409300917,
+        0.20436935854012522,
+        0.15661940052978288
+      ],
+      "expected_goals": [
+        2.0426662214473463,
+        0.898402268429693
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557503",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "record_sha256": "e8a0e7278223e9a36b77ecf70c3c4efc8623f2fd15e7965ee7a9f3fe6d57dbb7",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.5394410331910171,
+        0.22140352951770606,
+        0.23915543729127695
+      ],
+      "expected_goals": [
+        1.927172081358694,
+        1.2165392613967252
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1563302",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "record_sha256": "c5258527d9785060a1072328569f9b8bda1a3b374c66706583ed894981a4dc14",
+      "source_snapshot_id": "531d15e098974c5688d31c0012dd0f96",
+      "source_sha256": "adc5661e0b42c170e55d992f2a475290c822bdeed8e76c0c2acce0f9ef37fef6",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.5192877526121895,
+        0.23880553408258715,
+        0.2419067133052232
+      ],
+      "expected_goals": [
+        1.7152660776630297,
+        1.0931812396679832
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1563303",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "record_sha256": "503ceeb6fdca4005ebaf384ba81ddc50a2c27cc034a9be8364e6ed5afe051433",
+      "source_snapshot_id": "531d15e098974c5688d31c0012dd0f96",
+      "source_sha256": "adc5661e0b42c170e55d992f2a475290c822bdeed8e76c0c2acce0f9ef37fef6",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.34492722732678,
+        0.29316006669636074,
+        0.3619127059768591
+      ],
+      "expected_goals": [
+        1.0713399687957401,
+        1.1049293108595042
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1563305",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "record_sha256": "c83f2e42f9568ec9d8c4f568e93372546f714c3f0c69677df00442bf2e79daca",
+      "source_snapshot_id": "531d15e098974c5688d31c0012dd0f96",
+      "source_sha256": "adc5661e0b42c170e55d992f2a475290c822bdeed8e76c0c2acce0f9ef37fef6",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.4873542091561457,
+        0.22847060543509579,
+        0.28417518540875836
+      ],
+      "expected_goals": [
+        1.8258381436692257,
+        1.347968088108835
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1563306",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "record_sha256": "acc46b63e44bb2b73a042216f4a95db7eeeaffd8ca081a78b481316ad62a8183",
+      "source_snapshot_id": "531d15e098974c5688d31c0012dd0f96",
+      "source_sha256": "adc5661e0b42c170e55d992f2a475290c822bdeed8e76c0c2acce0f9ef37fef6",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.33409003015796085,
+        0.27855588685547883,
+        0.3873540829865606
+      ],
+      "expected_goals": [
+        1.1276033655368902,
+        1.236758619083469
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1563308",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "record_sha256": "98eecd9bd9ce9bdcfee92bfdfac14e98c4663cd27c58b1645d00aee0d2770454",
+      "source_snapshot_id": "531d15e098974c5688d31c0012dd0f96",
+      "source_sha256": "adc5661e0b42c170e55d992f2a475290c822bdeed8e76c0c2acce0f9ef37fef6",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.426395424071635,
+        0.27723594858369344,
+        0.2963686273446717
+      ],
+      "expected_goals": [
+        1.3060339366862244,
+        1.0397564189689434
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1563310",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "record_sha256": "19105459dffc000c161b886ad72ba9ccbc3ecd86ae395a4530e6ba24f3ce6f2f",
+      "source_snapshot_id": "531d15e098974c5688d31c0012dd0f96",
+      "source_sha256": "adc5661e0b42c170e55d992f2a475290c822bdeed8e76c0c2acce0f9ef37fef6",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.44317470711654133,
+        0.23482710948207675,
+        0.3219981834013823
+      ],
+      "expected_goals": [
+        1.7050250039282566,
+        1.4234354300664982
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1570480",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:15:00+00:00",
+      "record_sha256": "b0299985e12c965a4cca55089f038d28b873653eca3500c9a04d17cfb31cbad3",
+      "source_snapshot_id": "fec768a40dca4ec5b3476665e830f701",
+      "source_sha256": "fd055b6b182ba85cb3c71c1d3572587b894f66842fe3481832c5555137a58119",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.44603144134394734,
+        0.27248367519470745,
+        0.2814848834613455
+      ],
+      "expected_goals": [
+        1.3635793928797248,
+        1.0234169958996047
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1552251",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:30:00+00:00",
+      "record_sha256": "d78b363953c7bc8e3a5cb2bc3efd4b4c52c9c54fd96f177f20fdcbf8b7dfd252",
+      "source_snapshot_id": "1a6e71cfaa9046bc9f2c97f23d14a20b",
+      "source_sha256": "a61cc96c1a01f1d7cba37e049052af8b77a8857e287817f999cf900ce2b7828f",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.09817942848238408,
+        0.1502989085797103,
+        0.7515216629379049
+      ],
+      "expected_goals": [
+        0.8488887878700091,
+        2.6154160673634075
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1575559",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T15:30:00+00:00",
+      "record_sha256": "9cc435c0cc99cc525afd01be94c84fef956f291f1aaa3d812be9d2018c433adc",
+      "source_snapshot_id": "1b48c77868054f989d6478b963d3927d",
+      "source_sha256": "9b9c4672a7aa43cbb1f0a6afd6a596af4747715ed51093244f25d1d9552d1efc",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.11763154549120343,
+        0.18597762593757708,
+        0.6963908285712197
+      ],
+      "expected_goals": [
+        0.7561588776874817,
+        2.1596839541669666
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1584485",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T16:00:00+00:00",
+      "record_sha256": "9c0ea72f761a69899b38593b22675aa55031dd32a8e0b387bf63325ff0472438",
+      "source_snapshot_id": "0f9c941b2df9425282bf277527e62a1a",
+      "source_sha256": "80f4f5ae596bdeb53fbc520763d4dc6a9ab1510c26cac237ddc0bd4639f30e58",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.26834553885020024,
+        0.22009378193844414,
+        0.5115606792113547
+      ],
+      "expected_goals": [
+        1.3627948096505471,
+        1.9481772593134001
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1552838",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T16:15:00+00:00",
+      "record_sha256": "2414857d8ee2b7978cf4777219cb0f9bdb55ef2d1aab4a7b0695ebd628d8aec0",
+      "source_snapshot_id": "e1ab32069e744c2bb780e1e92cd59250",
+      "source_sha256": "a7109ffcf8e05006322d5c2ca770b041c441d1faba29945f92d3d3945bf171c1",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.5854574661233574,
+        0.23737926505806567,
+        0.1771632688185764
+      ],
+      "expected_goals": [
+        1.7078214940682759,
+        0.8175439331933236
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1550220",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T17:00:00+00:00",
+      "record_sha256": "f8ed17425f0bc3dd583196da9c9d2de9296a06baf762096fd6c9abba4e2ae616",
+      "source_snapshot_id": "24bbd7e1a572415ebb085aee266d7b60",
+      "source_sha256": "b8b97d6088e46b86ba99efbfec54c7aec9dc32cb6dd898ca88e64fc3d6d04fab",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.10973144007348787,
+        0.14575147306513433,
+        0.7445170868613776
+      ],
+      "expected_goals": [
+        1.0194866475201363,
+        2.8072284323486114
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1557505",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "record_sha256": "b7ae4a52da56fa8bda5957d2f11d1e07214144658910b83461eb2e4512d4c821",
+      "source_snapshot_id": "ccff082003c8471b8fa66bcc51bfb136",
+      "source_sha256": "d43cd835d5d39596c1a6c747ffb7ca40321f191e82e9cc3f4350ecda37e826f0",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.3661142904167701,
+        0.2547332574568108,
+        0.37915245212641907
+      ],
+      "expected_goals": [
+        1.3671307672724327,
+        1.3957097898806252
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1570482",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "record_sha256": "30cf4a5a7446ecfa865d4a1c177682c37a6cdb706f111792564c3b036f49051e",
+      "source_snapshot_id": "fec768a40dca4ec5b3476665e830f701",
+      "source_sha256": "fd055b6b182ba85cb3c71c1d3572587b894f66842fe3481832c5555137a58119",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.5529415649296221,
+        0.21582746568059447,
+        0.2312309693897834
+      ],
+      "expected_goals": [
+        1.999987409886404,
+        1.2272173845051275
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1575243",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "record_sha256": "a30fb0f417bd21ec1f98a99de2564f267e0d0408270da685c5d990b537955ede",
+      "source_snapshot_id": "ea312bb41ed84d9aa22bf6acee6cfd73",
+      "source_sha256": "fbb121b038d252728d31a14d8a8e20dc09758e15a2efe732a2086dd69da97cd9",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.5283260723550987,
+        0.2176135245761281,
+        0.25406040306877337
+      ],
+      "expected_goals": [
+        1.9838667183403598,
+        1.3219145087917024
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1552249",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T17:45:00+00:00",
+      "record_sha256": "97c1235999cac0c54472d2c36aae6ebe851a64dc25d2d18f0bb13c294114faf2",
+      "source_snapshot_id": "1a6e71cfaa9046bc9f2c97f23d14a20b",
+      "source_sha256": "a61cc96c1a01f1d7cba37e049052af8b77a8857e287817f999cf900ce2b7828f",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.3175735773548774,
+        0.23660725811585165,
+        0.445819164529271
+      ],
+      "expected_goals": [
+        1.3921561143224612,
+        1.6882069255076397
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1575561",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T18:00:00+00:00",
+      "record_sha256": "6018127f420f39084cf8d3daf9e9345182fd109764e2af823095c57dd1c9e3fa",
+      "source_snapshot_id": "1b48c77868054f989d6478b963d3927d",
+      "source_sha256": "9b9c4672a7aa43cbb1f0a6afd6a596af4747715ed51093244f25d1d9552d1efc",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.1905323791997342,
+        0.2860154693469853,
+        0.523452151453281
+      ],
+      "expected_goals": [
+        0.677240556505267,
+        1.3266188307315963
+      ]
+    },
+    {
+      "fixture_id": "api-football:fixture:1552244",
+      "model_version": "ridge_poisson_api_silver_v1",
+      "horizon": "EARLY_24_TO_168H",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "kickoff_utc": "2026-12-05T19:00:00+00:00",
+      "record_sha256": "da798e10c2287318d4534cba980e47defb8ec0171286cd217f182956ea5bbca7",
+      "source_snapshot_id": "1a6e71cfaa9046bc9f2c97f23d14a20b",
+      "source_sha256": "a61cc96c1a01f1d7cba37e049052af8b77a8857e287817f999cf900ce2b7828f",
+      "base_training_sha256": "61782f52d0be07156c1c2352cc082f393701cc6c5448412aeeebde706023d0e5",
+      "training_rows": 11971,
+      "p": [
+        0.24840290479942412,
+        0.20461539533077774,
+        0.546981699869798
+      ],
+      "expected_goals": [
+        1.4313903020070775,
+        2.184739476984539
       ]
     }
   ]
