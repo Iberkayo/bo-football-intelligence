@@ -3,8 +3,8 @@
   "publication_state": "VERIFIED_PAPER_LEDGER_EXPORT",
   "source": "BO_BET_APPEND_ONLY_LEDGER",
   "model_version": "ridge_poisson_api_silver_v1",
-  "fixtures_snapshot_at_utc": "2026-12-03T05:30:12.259126+00:00",
-  "exported_at_utc": "2026-12-03T06:01:22.008882+00:00",
+  "fixtures_snapshot_at_utc": "2026-12-03T17:00:12.660956+00:00",
+  "exported_at_utc": "2026-12-03T17:21:44.031784+00:00",
   "forecasts": [
     {
       "fixture_id": "api-football:fixture:1575221",

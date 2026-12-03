@@ -4,7 +4,7 @@
   "publication_state": "VERIFIED_PAPER_SETTLEMENT",
   "model_version": "ridge_poisson_api_silver_v1",
   "source": "PUBLISHED_PREDICTIONS_PLUS_SILVER_FINAL_SCORES",
-  "exported_at_utc": "2026-12-03T06:01:22.629419+00:00",
+  "exported_at_utc": "2026-12-03T17:21:44.455216+00:00",
   "summary": {
     "total": 206,
     "hits": 106
