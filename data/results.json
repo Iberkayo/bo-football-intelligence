@@ -4,10 +4,10 @@
   "publication_state": "VERIFIED_PAPER_SETTLEMENT",
   "model_version": "ridge_poisson_api_silver_v1",
   "source": "PUBLISHED_PREDICTIONS_PLUS_SILVER_FINAL_SCORES",
-  "exported_at_utc": "2026-12-03T17:21:44.455216+00:00",
+  "exported_at_utc": "2026-12-08T17:21:22.192384+00:00",
   "summary": {
-    "total": 206,
-    "hits": 106
+    "total": 292,
+    "hits": 143
   },
   "results": [
     {
@@ -4953,6 +4953,2070 @@
       "hit": true,
       "score_observed_at_utc": "2026-12-03T05:30:06.638395+00:00",
       "score_source_sha256": "4f27bfb29659344c4e627fe5591339307fcec6a939050bd5b013a8de1e3d00bf"
+    },
+    {
+      "fixture_id": "api-football:fixture:1557496",
+      "league": "premier",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "kickoff_utc": "2026-12-03T20:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "8c76982f92d8299f73f6041977f062da148eb9c631b08a8a3758134532e4bf27",
+      "p": [
+        0.4566886159269848,
+        0.24262681809289874,
+        0.30068456598011606
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:04.418054+00:00",
+      "score_source_sha256": "c640316b5e42bfd74b502ab5d21fc5980153a4e9539cc63250e62074c49decda"
+    },
+    {
+      "fixture_id": "api-football:fixture:1584488",
+      "league": "superlig",
+      "home": "Galatasaray",
+      "away": "Rizespor",
+      "kickoff_utc": "2026-12-04T17:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "61254506838254d797b82029594dcf74fb87161d5c1cde41023bd33e34d465f2",
+      "p": [
+        0.7928001920207886,
+        0.13058735041189692,
+        0.07661245756731436
+      ],
+      "pick": "1",
+      "score": [
+        3,
+        2
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:03.400538+00:00",
+      "score_source_sha256": "7c37f290a50287c0f54308140c083e36e3dfc841ac822d213f53dd96655766ef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552250",
+      "league": "eredivisie",
+      "home": "Telstar",
+      "away": "Groningen",
+      "kickoff_utc": "2026-12-04T19:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "205946222d8f26a4be2de88c8532fe7c8944170aed2f6641bbce7ff825e9400e",
+      "p": [
+        0.4195130534183799,
+        0.24631065117404966,
+        0.33417629540757016
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:08.548205+00:00",
+      "score_source_sha256": "e558ee4d11b16a5de5bc28db792e46b8fe22b0866e5410c26ff592ad1088a1de"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575239",
+      "league": "bundesliga",
+      "home": "Bayern München",
+      "away": "SC Paderborn 07",
+      "kickoff_utc": "2026-12-04T19:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "84939011f65ebaddfedb7fe0cb8b10482a48476f7e2b05760e7778308de3c50d",
+      "p": [
+        0.8256314507207075,
+        0.11605815152601923,
+        0.05831039775327304
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        0
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:07.166128+00:00",
+      "score_source_sha256": "d1f4d3c0be521edd078675b6433fae661217ec8caab7de2ac8676db938929342"
+    },
+    {
+      "fixture_id": "api-football:fixture:1550218",
+      "league": "seriea",
+      "home": "Bologna",
+      "away": "AS Roma",
+      "kickoff_utc": "2026-12-04T19:45:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "fe9f15e1bdfb609adaf88beffb6b645774a108f5c22e2b68d8534bf46b73b295",
+      "p": [
+        0.3148287564491111,
+        0.26815954025475547,
+        0.4170117032961333
+      ],
+      "pick": "2",
+      "score": [
+        1,
+        0
+      ],
+      "actual": "1",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:05.931776+00:00",
+      "score_source_sha256": "b9018cdb69262a0c6c8e5f70d38c0a22e26866b9df9f6226f3095e54693379ba"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552844",
+      "league": "ligue1",
+      "home": "Toulouse",
+      "away": "Paris Saint Germain",
+      "kickoff_utc": "2026-12-04T19:45:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "f6caac80e7b33d42bf99e725833972e31778c0650edcec23291f99208e248cbb",
+      "p": [
+        0.19363555933524512,
+        0.21403422829006927,
+        0.5923302123746855
+      ],
+      "pick": "2",
+      "score": [
+        0,
+        2
+      ],
+      "actual": "2",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:07.867552+00:00",
+      "score_source_sha256": "2c98bfc9086587901a522ff5d35dc3eebfc40c37dfb221d56ae5bc902c500cef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1563307",
+      "league": "championship",
+      "home": "Sheffield Utd",
+      "away": "West Ham",
+      "kickoff_utc": "2026-12-04T20:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "060b9ccd217a2adae45eacb85a76da19a68c61dce582e5dc58728e078318c2ae",
+      "p": [
+        0.43781641366734003,
+        0.2272391631917034,
+        0.33494442314095674
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:10.367095+00:00",
+      "score_source_sha256": "697f3e80b3a69850cac82d3e77118a3c98c062276a262786b90920efa288a0c9"
+    },
+    {
+      "fixture_id": "api-football:fixture:1570473",
+      "league": "laliga",
+      "home": "Alaves",
+      "away": "Espanyol",
+      "kickoff_utc": "2026-12-04T20:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "31e985f32afe702013984e52ac79f13f2f05afde2e87fecb959a70ade42db2c0",
+      "p": [
+        0.423577837106621,
+        0.2909349143476651,
+        0.28548724854571367
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        2
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:05.182254+00:00",
+      "score_source_sha256": "146e4a4759aac8598b69ae873db7f8ee2242d6225d06ac5e68cd546456d11b63"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575562",
+      "league": "primeira",
+      "home": "Sporting CP",
+      "away": "Maritimo",
+      "kickoff_utc": "2026-12-04T20:15:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "3a16396d5b2d4fe7e8408886efd019b718846f6b74b80d912178eb438eadaea7",
+      "p": [
+        0.9119563001129444,
+        0.06121849200876244,
+        0.02682520787829327
+      ],
+      "pick": "1",
+      "score": [
+        3,
+        2
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:09.427126+00:00",
+      "score_source_sha256": "1f3fb151b8d77f64e7c460617529d69ebe2a876e7179a59a8f1bcd3ed037d8ce"
+    },
+    {
+      "fixture_id": "api-football:fixture:1584491",
+      "league": "superlig",
+      "home": "Konyaspor",
+      "away": "Gaziantep FK",
+      "kickoff_utc": "2026-12-05T10:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "dc8816046e686d37f5b4b53eecb78511029da1b4e0ad06cee2caf724c5d1ce51",
+      "p": [
+        0.4433956703618704,
+        0.2663778102277045,
+        0.29022651941042527
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        0
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:03.400538+00:00",
+      "score_source_sha256": "7c37f290a50287c0f54308140c083e36e3dfc841ac822d213f53dd96655766ef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1557500",
+      "league": "premier",
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "852fd8f53783f24e2fb24b6b3bebd980bc0516bb86347d4f4375ab0f0e6071c4",
+      "p": [
+        0.3317282337712197,
+        0.22815703328472636,
+        0.44011473294405395
+      ],
+      "pick": "2",
+      "score": [
+        3,
+        0
+      ],
+      "actual": "1",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:04.418054+00:00",
+      "score_source_sha256": "c640316b5e42bfd74b502ab5d21fc5980153a4e9539cc63250e62074c49decda"
+    },
+    {
+      "fixture_id": "api-football:fixture:1563299",
+      "league": "championship",
+      "home": "Bolton",
+      "away": "Blackburn",
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "9874bce80dbae00a9d9165f5e1382e00ec945ee53af3438e27e2c5defd603ad2",
+      "p": [
+        0.37877418567311893,
+        0.25198444200051745,
+        0.36924137232636384
+      ],
+      "pick": "1",
+      "score": [
+        3,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:10.367095+00:00",
+      "score_source_sha256": "697f3e80b3a69850cac82d3e77118a3c98c062276a262786b90920efa288a0c9"
+    },
+    {
+      "fixture_id": "api-football:fixture:1563300",
+      "league": "championship",
+      "home": "Bristol City",
+      "away": "Swansea",
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "8f45727365add17039f66d812a50b8c27cae81f0decc3c7e0fbcbd7110f31b10",
+      "p": [
+        0.42974679553011963,
+        0.27337410335425216,
+        0.2968791011156282
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        4
+      ],
+      "actual": "2",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:10.367095+00:00",
+      "score_source_sha256": "697f3e80b3a69850cac82d3e77118a3c98c062276a262786b90920efa288a0c9"
+    },
+    {
+      "fixture_id": "api-football:fixture:1563304",
+      "league": "championship",
+      "home": "Middlesbrough",
+      "away": "Derby",
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "9d2aff30a1aad5c4c0c2851c161fcbb4e82839df2ed33c270dc0c7d10b838e6d",
+      "p": [
+        0.5602817593244319,
+        0.23309062648499643,
+        0.20662761419057157
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:10.367095+00:00",
+      "score_source_sha256": "697f3e80b3a69850cac82d3e77118a3c98c062276a262786b90920efa288a0c9"
+    },
+    {
+      "fixture_id": "api-football:fixture:1563309",
+      "league": "championship",
+      "home": "Watford",
+      "away": "Millwall",
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "c4beb8e5f10c69cf669e2c97928689edc45acbf4413025e25b254a0d739fff0a",
+      "p": [
+        0.38497682573654013,
+        0.28702687458282045,
+        0.32799629968063904
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        2
+      ],
+      "actual": "2",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:10.367095+00:00",
+      "score_source_sha256": "697f3e80b3a69850cac82d3e77118a3c98c062276a262786b90920efa288a0c9"
+    },
+    {
+      "fixture_id": "api-football:fixture:1570479",
+      "league": "laliga",
+      "home": "Racing Santander",
+      "away": "Deportivo La Coruna",
+      "kickoff_utc": "2026-12-05T13:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "9f07029797ae6971fbfb048477b89fb8a0c534cab63cf98f4d6814e439ab37b7",
+      "p": [
+        0.41220189164900134,
+        0.22459588679255507,
+        0.3632022215584434
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        2
+      ],
+      "actual": "2",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:05.182254+00:00",
+      "score_source_sha256": "146e4a4759aac8598b69ae873db7f8ee2242d6225d06ac5e68cd546456d11b63"
+    },
+    {
+      "fixture_id": "api-football:fixture:1584484",
+      "league": "superlig",
+      "home": "Amed",
+      "away": "Alanyaspor",
+      "kickoff_utc": "2026-12-05T13:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "22e4a43282af79c1842fe6627582e01cfb95fff1b63a3417aeb1ef297b072b1f",
+      "p": [
+        0.6304584123760378,
+        0.1936825059640089,
+        0.17585908165995298
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:03.400538+00:00",
+      "score_source_sha256": "7c37f290a50287c0f54308140c083e36e3dfc841ac822d213f53dd96655766ef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1550224",
+      "league": "seriea",
+      "home": "Monza",
+      "away": "Como",
+      "kickoff_utc": "2026-12-05T14:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "a0e00d120c22d01bc37d6c64476f2b4588008a41369c3696eb9d2e1106a0cd33",
+      "p": [
+        0.1864799482591504,
+        0.2328913764371365,
+        0.580628675303713
+      ],
+      "pick": "2",
+      "score": [
+        2,
+        0
+      ],
+      "actual": "1",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:05.931776+00:00",
+      "score_source_sha256": "b9018cdb69262a0c6c8e5f70d38c0a22e26866b9df9f6226f3095e54693379ba"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575240",
+      "league": "bundesliga",
+      "home": "RB Leipzig",
+      "away": "FSV Mainz 05",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "685a49b5eb8d364f855b6fd4fb0197a5082a947fb19a678dfce98a26ecfd5af9",
+      "p": [
+        0.6031345396129716,
+        0.20835811482553848,
+        0.1885073455614898
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        3
+      ],
+      "actual": "2",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:07.166128+00:00",
+      "score_source_sha256": "d1f4d3c0be521edd078675b6433fae661217ec8caab7de2ac8676db938929342"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575241",
+      "league": "bundesliga",
+      "home": "Bayer Leverkusen",
+      "away": "Borussia Mönchengladbach",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "dae1c79c575dcad988894f81c48a34aed70a2e8542fb1cc4685f69d7d6628cda",
+      "p": [
+        0.7318666156201723,
+        0.15186641753283636,
+        0.11626696684699088
+      ],
+      "pick": "1",
+      "score": [
+        3,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:07.166128+00:00",
+      "score_source_sha256": "d1f4d3c0be521edd078675b6433fae661217ec8caab7de2ac8676db938929342"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575242",
+      "league": "bundesliga",
+      "home": "SC Freiburg",
+      "away": "1899 Hoffenheim",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "bb3a8b65e6ea65fb13b767244a1e2ee94b0f4845c15ffe25b7d36957747da410",
+      "p": [
+        0.45478739555304704,
+        0.22388359547613307,
+        0.32132900897081945
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:07.166128+00:00",
+      "score_source_sha256": "d1f4d3c0be521edd078675b6433fae661217ec8caab7de2ac8676db938929342"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575244",
+      "league": "bundesliga",
+      "home": "FC Augsburg",
+      "away": "1. FC Köln",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "41bf4619bc4261e1ab921563c4736bf09528bf9f9a886d5eb942c56567735248",
+      "p": [
+        0.4958958346336991,
+        0.24614857309108595,
+        0.25795559227521514
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        0
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:07.166128+00:00",
+      "score_source_sha256": "d1f4d3c0be521edd078675b6433fae661217ec8caab7de2ac8676db938929342"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575245",
+      "league": "bundesliga",
+      "home": "Union Berlin",
+      "away": "Hamburger SV",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "61e1e124809fc7eb734fae32b6f55f3d16edc8bc1e43e234d7d87ec9836ad560",
+      "p": [
+        0.40808660549707576,
+        0.2723110108671323,
+        0.3196023836357922
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        2
+      ],
+      "actual": "2",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:07.166128+00:00",
+      "score_source_sha256": "d1f4d3c0be521edd078675b6433fae661217ec8caab7de2ac8676db938929342"
+    },
+    {
+      "fixture_id": "api-football:fixture:1557497",
+      "league": "premier",
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "8283f7df3d082900c5e2b8e340d2362fb467ad90d7e978c9511820b718a206f8",
+      "p": [
+        0.5215129737000564,
+        0.2340430563187335,
+        0.2444439699812096
+      ],
+      "pick": "1",
+      "score": [
+        3,
+        3
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:04.418054+00:00",
+      "score_source_sha256": "c640316b5e42bfd74b502ab5d21fc5980153a4e9539cc63250e62074c49decda"
+    },
+    {
+      "fixture_id": "api-football:fixture:1557498",
+      "league": "premier",
+      "home": "Bournemouth",
+      "away": "Hull City",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "f82ad530ba7aebc360a6a09caf1f9ebb85b8b4782638bb5d123e20417cd63621",
+      "p": [
+        0.4041557388182426,
+        0.27531214445026553,
+        0.32053211673149207
+      ],
+      "pick": "1",
+      "score": [
+        0,
+        2
+      ],
+      "actual": "2",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:04.418054+00:00",
+      "score_source_sha256": "c640316b5e42bfd74b502ab5d21fc5980153a4e9539cc63250e62074c49decda"
+    },
+    {
+      "fixture_id": "api-football:fixture:1557502",
+      "league": "premier",
+      "home": "Leeds",
+      "away": "Ipswich",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "41fc71d9f7baaad1bb32e56991a052437ae3960df088441084cda13d686f371d",
+      "p": [
+        0.6390112409300917,
+        0.20436935854012522,
+        0.15661940052978288
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:04.418054+00:00",
+      "score_source_sha256": "c640316b5e42bfd74b502ab5d21fc5980153a4e9539cc63250e62074c49decda"
+    },
+    {
+      "fixture_id": "api-football:fixture:1563302",
+      "league": "championship",
+      "home": "Cardiff",
+      "away": "Lincoln",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "c5258527d9785060a1072328569f9b8bda1a3b374c66706583ed894981a4dc14",
+      "p": [
+        0.5192877526121895,
+        0.23880553408258715,
+        0.2419067133052232
+      ],
+      "pick": "1",
+      "score": [
+        3,
+        2
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:10.367095+00:00",
+      "score_source_sha256": "697f3e80b3a69850cac82d3e77118a3c98c062276a262786b90920efa288a0c9"
+    },
+    {
+      "fixture_id": "api-football:fixture:1563303",
+      "league": "championship",
+      "home": "Charlton",
+      "away": "Birmingham",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "503ceeb6fdca4005ebaf384ba81ddc50a2c27cc034a9be8364e6ed5afe051433",
+      "p": [
+        0.34492722732678,
+        0.29316006669636074,
+        0.3619127059768591
+      ],
+      "pick": "2",
+      "score": [
+        2,
+        1
+      ],
+      "actual": "1",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:10.367095+00:00",
+      "score_source_sha256": "697f3e80b3a69850cac82d3e77118a3c98c062276a262786b90920efa288a0c9"
+    },
+    {
+      "fixture_id": "api-football:fixture:1563305",
+      "league": "championship",
+      "home": "Norwich",
+      "away": "Wrexham",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "c83f2e42f9568ec9d8c4f568e93372546f714c3f0c69677df00442bf2e79daca",
+      "p": [
+        0.4873542091561457,
+        0.22847060543509579,
+        0.28417518540875836
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:10.367095+00:00",
+      "score_source_sha256": "697f3e80b3a69850cac82d3e77118a3c98c062276a262786b90920efa288a0c9"
+    },
+    {
+      "fixture_id": "api-football:fixture:1563306",
+      "league": "championship",
+      "home": "Portsmouth",
+      "away": "West Brom",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "acc46b63e44bb2b73a042216f4a95db7eeeaffd8ca081a78b481316ad62a8183",
+      "p": [
+        0.33409003015796085,
+        0.27855588685547883,
+        0.3873540829865606
+      ],
+      "pick": "2",
+      "score": [
+        0,
+        2
+      ],
+      "actual": "2",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:10.367095+00:00",
+      "score_source_sha256": "697f3e80b3a69850cac82d3e77118a3c98c062276a262786b90920efa288a0c9"
+    },
+    {
+      "fixture_id": "api-football:fixture:1563308",
+      "league": "championship",
+      "home": "Stoke City",
+      "away": "QPR",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "98eecd9bd9ce9bdcfee92bfdfac14e98c4663cd27c58b1645d00aee0d2770454",
+      "p": [
+        0.426395424071635,
+        0.27723594858369344,
+        0.2963686273446717
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        0
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:10.367095+00:00",
+      "score_source_sha256": "697f3e80b3a69850cac82d3e77118a3c98c062276a262786b90920efa288a0c9"
+    },
+    {
+      "fixture_id": "api-football:fixture:1563310",
+      "league": "championship",
+      "home": "Wolves",
+      "away": "Southampton",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "19105459dffc000c161b886ad72ba9ccbc3ecd86ae395a4530e6ba24f3ce6f2f",
+      "p": [
+        0.44317470711654133,
+        0.23482710948207675,
+        0.3219981834013823
+      ],
+      "pick": "1",
+      "score": [
+        4,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:10.367095+00:00",
+      "score_source_sha256": "697f3e80b3a69850cac82d3e77118a3c98c062276a262786b90920efa288a0c9"
+    },
+    {
+      "fixture_id": "api-football:fixture:1570480",
+      "league": "laliga",
+      "home": "Rayo Vallecano",
+      "away": "Levante",
+      "kickoff_utc": "2026-12-05T15:15:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "b0299985e12c965a4cca55089f038d28b873653eca3500c9a04d17cfb31cbad3",
+      "p": [
+        0.44603144134394734,
+        0.27248367519470745,
+        0.2814848834613455
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:05.182254+00:00",
+      "score_source_sha256": "146e4a4759aac8598b69ae873db7f8ee2242d6225d06ac5e68cd546456d11b63"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552251",
+      "league": "eredivisie",
+      "home": "Willem II",
+      "away": "Feyenoord",
+      "kickoff_utc": "2026-12-05T15:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "d78b363953c7bc8e3a5cb2bc3efd4b4c52c9c54fd96f177f20fdcbf8b7dfd252",
+      "p": [
+        0.09817942848238408,
+        0.1502989085797103,
+        0.7515216629379049
+      ],
+      "pick": "2",
+      "score": [
+        1,
+        0
+      ],
+      "actual": "1",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:08.548205+00:00",
+      "score_source_sha256": "e558ee4d11b16a5de5bc28db792e46b8fe22b0866e5410c26ff592ad1088a1de"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575559",
+      "league": "primeira",
+      "home": "Nacional",
+      "away": "Benfica",
+      "kickoff_utc": "2026-12-05T15:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "9cc435c0cc99cc525afd01be94c84fef956f291f1aaa3d812be9d2018c433adc",
+      "p": [
+        0.11763154549120343,
+        0.18597762593757708,
+        0.6963908285712197
+      ],
+      "pick": "2",
+      "score": [
+        0,
+        4
+      ],
+      "actual": "2",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:09.427126+00:00",
+      "score_source_sha256": "1f3fb151b8d77f64e7c460617529d69ebe2a876e7179a59a8f1bcd3ed037d8ce"
+    },
+    {
+      "fixture_id": "api-football:fixture:1584485",
+      "league": "superlig",
+      "home": "Başakşehir",
+      "away": "Fenerbahçe",
+      "kickoff_utc": "2026-12-05T16:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "9c0ea72f761a69899b38593b22675aa55031dd32a8e0b387bf63325ff0472438",
+      "p": [
+        0.26834553885020024,
+        0.22009378193844414,
+        0.5115606792113547
+      ],
+      "pick": "2",
+      "score": [
+        2,
+        2
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:03.400538+00:00",
+      "score_source_sha256": "7c37f290a50287c0f54308140c083e36e3dfc841ac822d213f53dd96655766ef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552838",
+      "league": "ligue1",
+      "home": "Lille",
+      "away": "Auxerre",
+      "kickoff_utc": "2026-12-05T16:15:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "2414857d8ee2b7978cf4777219cb0f9bdb55ef2d1aab4a7b0695ebd628d8aec0",
+      "p": [
+        0.5854574661233574,
+        0.23737926505806567,
+        0.1771632688185764
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:07.867552+00:00",
+      "score_source_sha256": "2c98bfc9086587901a522ff5d35dc3eebfc40c37dfb221d56ae5bc902c500cef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1550220",
+      "league": "seriea",
+      "home": "Frosinone",
+      "away": "Inter",
+      "kickoff_utc": "2026-12-05T17:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "f8ed17425f0bc3dd583196da9c9d2de9296a06baf762096fd6c9abba4e2ae616",
+      "p": [
+        0.10973144007348787,
+        0.14575147306513433,
+        0.7445170868613776
+      ],
+      "pick": "2",
+      "score": [
+        4,
+        4
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:05.931776+00:00",
+      "score_source_sha256": "b9018cdb69262a0c6c8e5f70d38c0a22e26866b9df9f6226f3095e54693379ba"
+    },
+    {
+      "fixture_id": "api-football:fixture:1557505",
+      "league": "premier",
+      "home": "Nottingham Forest",
+      "away": "Brighton",
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "b7ae4a52da56fa8bda5957d2f11d1e07214144658910b83461eb2e4512d4c821",
+      "p": [
+        0.3661142904167701,
+        0.2547332574568108,
+        0.37915245212641907
+      ],
+      "pick": "2",
+      "score": [
+        0,
+        0
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:04.418054+00:00",
+      "score_source_sha256": "c640316b5e42bfd74b502ab5d21fc5980153a4e9539cc63250e62074c49decda"
+    },
+    {
+      "fixture_id": "api-football:fixture:1570482",
+      "league": "laliga",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "30cf4a5a7446ecfa865d4a1c177682c37a6cdb706f111792564c3b036f49051e",
+      "p": [
+        0.5529415649296221,
+        0.21582746568059447,
+        0.2312309693897834
+      ],
+      "pick": "1",
+      "score": [
+        3,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:05.182254+00:00",
+      "score_source_sha256": "146e4a4759aac8598b69ae873db7f8ee2242d6225d06ac5e68cd546456d11b63"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575243",
+      "league": "bundesliga",
+      "home": "Eintracht Frankfurt",
+      "away": "Werder Bremen",
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "a30fb0f417bd21ec1f98a99de2564f267e0d0408270da685c5d990b537955ede",
+      "p": [
+        0.5283260723550987,
+        0.2176135245761281,
+        0.25406040306877337
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:07.166128+00:00",
+      "score_source_sha256": "d1f4d3c0be521edd078675b6433fae661217ec8caab7de2ac8676db938929342"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552249",
+      "league": "eredivisie",
+      "home": "Sparta Rotterdam",
+      "away": "NEC Nijmegen",
+      "kickoff_utc": "2026-12-05T17:45:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "97c1235999cac0c54472d2c36aae6ebe851a64dc25d2d18f0bb13c294114faf2",
+      "p": [
+        0.3175735773548774,
+        0.23660725811585165,
+        0.445819164529271
+      ],
+      "pick": "2",
+      "score": [
+        0,
+        3
+      ],
+      "actual": "2",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:08.548205+00:00",
+      "score_source_sha256": "e558ee4d11b16a5de5bc28db792e46b8fe22b0866e5410c26ff592ad1088a1de"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575561",
+      "league": "primeira",
+      "home": "Santa Clara",
+      "away": "FC Porto",
+      "kickoff_utc": "2026-12-05T18:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "6018127f420f39084cf8d3daf9e9345182fd109764e2af823095c57dd1c9e3fa",
+      "p": [
+        0.1905323791997342,
+        0.2860154693469853,
+        0.523452151453281
+      ],
+      "pick": "2",
+      "score": [
+        2,
+        2
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:09.427126+00:00",
+      "score_source_sha256": "1f3fb151b8d77f64e7c460617529d69ebe2a876e7179a59a8f1bcd3ed037d8ce"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552244",
+      "league": "eredivisie",
+      "home": "AZ Alkmaar",
+      "away": "PSV Eindhoven",
+      "kickoff_utc": "2026-12-05T19:00:00+00:00",
+      "frozen_at_utc": "2026-11-28T19:04:46.489241+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "da798e10c2287318d4534cba980e47defb8ec0171286cd217f182956ea5bbca7",
+      "p": [
+        0.24840290479942412,
+        0.20461539533077774,
+        0.546981699869798
+      ],
+      "pick": "2",
+      "score": [
+        1,
+        2
+      ],
+      "actual": "2",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:08.548205+00:00",
+      "score_source_sha256": "e558ee4d11b16a5de5bc28db792e46b8fe22b0866e5410c26ff592ad1088a1de"
+    },
+    {
+      "fixture_id": "api-football:fixture:1550225",
+      "league": "seriea",
+      "home": "Napoli",
+      "away": "Lecce",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "frozen_at_utc": "2026-11-29T06:09:22.100087+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "fcfcc0e844935e244a87a757310383467d8f8969a0276f5f30a1de525c85eab1",
+      "p": [
+        0.6634042156557092,
+        0.21916130132730416,
+        0.11743448301698665
+      ],
+      "pick": "1",
+      "score": [
+        0,
+        1
+      ],
+      "actual": "2",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:05.931776+00:00",
+      "score_source_sha256": "b9018cdb69262a0c6c8e5f70d38c0a22e26866b9df9f6226f3095e54693379ba"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552837",
+      "league": "ligue1",
+      "home": "Lens",
+      "away": "Le Havre",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "frozen_at_utc": "2026-11-29T06:09:22.100087+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "1587d0c80e8edb4ce59c427cc34337f42f22c43ab77de70ff384ae2dea901878",
+      "p": [
+        0.638546821075215,
+        0.21540351449129505,
+        0.1460496644334897
+      ],
+      "pick": "1",
+      "score": [
+        0,
+        1
+      ],
+      "actual": "2",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:07.867552+00:00",
+      "score_source_sha256": "2c98bfc9086587901a522ff5d35dc3eebfc40c37dfb221d56ae5bc902c500cef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552840",
+      "league": "ligue1",
+      "home": "Monaco",
+      "away": "Angers",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "frozen_at_utc": "2026-11-29T06:09:22.100087+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "9430a9ca81ad9a68b474a5464810454cea01c873e4697c4d35f85405811cf306",
+      "p": [
+        0.6895599145335031,
+        0.18632427222603865,
+        0.12411581324045917
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:07.867552+00:00",
+      "score_source_sha256": "2c98bfc9086587901a522ff5d35dc3eebfc40c37dfb221d56ae5bc902c500cef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552841",
+      "league": "ligue1",
+      "home": "Paris FC",
+      "away": "Le Mans",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "frozen_at_utc": "2026-11-29T06:09:22.100087+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "e6c9746c650cf03b66274381bfc0dcb1dd46fb387c59b251eeadaa6948f10eaf",
+      "p": [
+        0.521133948359122,
+        0.2280588923584214,
+        0.2508071592824565
+      ],
+      "pick": "1",
+      "score": [
+        0,
+        0
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:07.867552+00:00",
+      "score_source_sha256": "2c98bfc9086587901a522ff5d35dc3eebfc40c37dfb221d56ae5bc902c500cef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552843",
+      "league": "ligue1",
+      "home": "Strasbourg",
+      "away": "Lorient",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "frozen_at_utc": "2026-11-29T06:09:22.100087+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "1f6ccce734093bbca20888dba65d20d519a2786bdfe5506f9ebfb0f17ca4a3ee",
+      "p": [
+        0.5303589778096861,
+        0.22791664558051844,
+        0.2417243766097949
+      ],
+      "pick": "1",
+      "score": [
+        0,
+        2
+      ],
+      "actual": "2",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:07.867552+00:00",
+      "score_source_sha256": "2c98bfc9086587901a522ff5d35dc3eebfc40c37dfb221d56ae5bc902c500cef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552248",
+      "league": "eredivisie",
+      "home": "Fortuna Sittard",
+      "away": "PEC Zwolle",
+      "kickoff_utc": "2026-12-05T20:00:00+00:00",
+      "frozen_at_utc": "2026-11-29T06:09:22.100087+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "0177f62e6660914ccacf7dd3280224dddd3eae4d7e5a867b48fa994836bbb0ff",
+      "p": [
+        0.4618745345121138,
+        0.24823193445050795,
+        0.2898935310373782
+      ],
+      "pick": "1",
+      "score": [
+        0,
+        0
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:08.548205+00:00",
+      "score_source_sha256": "e558ee4d11b16a5de5bc28db792e46b8fe22b0866e5410c26ff592ad1088a1de"
+    },
+    {
+      "fixture_id": "api-football:fixture:1557499",
+      "league": "premier",
+      "home": "Brentford",
+      "away": "Manchester City",
+      "kickoff_utc": "2026-12-05T20:00:00+00:00",
+      "frozen_at_utc": "2026-11-29T06:09:22.100087+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "1770c8f3fb7f3247c64345c8e203c6c420997a39027cb6bd6ae30565d2063bc8",
+      "p": [
+        0.2501375905302578,
+        0.2248352143664655,
+        0.5250271951032773
+      ],
+      "pick": "2",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:04.418054+00:00",
+      "score_source_sha256": "c640316b5e42bfd74b502ab5d21fc5980153a4e9539cc63250e62074c49decda"
+    },
+    {
+      "fixture_id": "api-football:fixture:1570476",
+      "league": "laliga",
+      "home": "Barcelona",
+      "away": "Celta Vigo",
+      "kickoff_utc": "2026-12-05T20:00:00+00:00",
+      "frozen_at_utc": "2026-11-29T06:09:22.100087+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "07b114b0b7c02cf4e0d55a3a4bf972dbc9590744bbc1c5668e8a8f27ebc2eccc",
+      "p": [
+        0.7730246461140654,
+        0.1336810520752624,
+        0.09329430181067216
+      ],
+      "pick": "1",
+      "score": [
+        4,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:05.182254+00:00",
+      "score_source_sha256": "146e4a4759aac8598b69ae873db7f8ee2242d6225d06ac5e68cd546456d11b63"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575555",
+      "league": "primeira",
+      "home": "SC Braga",
+      "away": "Arouca",
+      "kickoff_utc": "2026-12-05T20:30:00+00:00",
+      "frozen_at_utc": "2026-11-29T06:09:22.100087+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "c4aa846118fabe98899bb5cef7906f55215201bf168ea639395f920335c4ad63",
+      "p": [
+        0.6268407637751575,
+        0.20039192190760124,
+        0.17276731431724193
+      ],
+      "pick": "1",
+      "score": [
+        3,
+        2
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:09.427126+00:00",
+      "score_source_sha256": "1f3fb151b8d77f64e7c460617529d69ebe2a876e7179a59a8f1bcd3ed037d8ce"
+    },
+    {
+      "fixture_id": "api-football:fixture:1584487",
+      "league": "superlig",
+      "home": "Erzurumspor FK",
+      "away": "Kocaelispor",
+      "kickoff_utc": "2026-12-06T10:30:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "e14faa60524aace2bc8b7e6ccf715730ab804f1716a7db969e3ab35182af135f",
+      "p": [
+        0.30871662898951235,
+        0.34101659403542683,
+        0.3502667769750609
+      ],
+      "pick": "2",
+      "score": [
+        2,
+        2
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:03.400538+00:00",
+      "score_source_sha256": "7c37f290a50287c0f54308140c083e36e3dfc841ac822d213f53dd96655766ef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552247",
+      "league": "eredivisie",
+      "home": "Heerenveen",
+      "away": "Cambuur",
+      "kickoff_utc": "2026-12-06T11:15:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "3c018a6a1b8a76cd0ae64d0d50c33db7bef9cd43df2b4df8bb996166a4dd2da4",
+      "p": [
+        0.46628234265598645,
+        0.20363015488121744,
+        0.3300875024627959
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:08.548205+00:00",
+      "score_source_sha256": "e558ee4d11b16a5de5bc28db792e46b8fe22b0866e5410c26ff592ad1088a1de"
+    },
+    {
+      "fixture_id": "api-football:fixture:1550221",
+      "league": "seriea",
+      "home": "Genoa",
+      "away": "Torino",
+      "kickoff_utc": "2026-12-06T11:30:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "6a26490212680692fb257d4094cc9f0b1075c694b38cf4dc124df34382a86330",
+      "p": [
+        0.3927885177147668,
+        0.29517078829681404,
+        0.31204069398841905
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        2
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:05.931776+00:00",
+      "score_source_sha256": "b9018cdb69262a0c6c8e5f70d38c0a22e26866b9df9f6226f3095e54693379ba"
+    },
+    {
+      "fixture_id": "api-football:fixture:1563301",
+      "league": "championship",
+      "home": "Burnley",
+      "away": "Preston",
+      "kickoff_utc": "2026-12-06T12:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "024ade9bb4de5c64e2fe07cfdee0f480be0358cd4b233c92c6464981b6fe74f1",
+      "p": [
+        0.6279328472148994,
+        0.2305229009120994,
+        0.14154425187300182
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:10.367095+00:00",
+      "score_source_sha256": "697f3e80b3a69850cac82d3e77118a3c98c062276a262786b90920efa288a0c9"
+    },
+    {
+      "fixture_id": "api-football:fixture:1570478",
+      "league": "laliga",
+      "home": "Osasuna",
+      "away": "Elche",
+      "kickoff_utc": "2026-12-06T13:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "db3900b090ab245be35c23b8b7c746997246702be0e8546d291899eb8f313f00",
+      "p": [
+        0.4383359347819054,
+        0.2556275981322688,
+        0.30603646708582577
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        0
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:05.182254+00:00",
+      "score_source_sha256": "146e4a4759aac8598b69ae873db7f8ee2242d6225d06ac5e68cd546456d11b63"
+    },
+    {
+      "fixture_id": "api-football:fixture:1584486",
+      "league": "superlig",
+      "home": "Beşiktaş",
+      "away": "Samsunspor",
+      "kickoff_utc": "2026-12-06T13:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "f7d0e5bb190a8416f91e638f68e51b61c69554073df31d7f0967dd95bb91c2c3",
+      "p": [
+        0.5628753037375445,
+        0.2347491421367047,
+        0.2023755541257508
+      ],
+      "pick": "1",
+      "score": [
+        6,
+        2
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:03.400538+00:00",
+      "score_source_sha256": "7c37f290a50287c0f54308140c083e36e3dfc841ac822d213f53dd96655766ef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1584489",
+      "league": "superlig",
+      "home": "Gençlerbirliği S.K.",
+      "away": "Eyüpspor",
+      "kickoff_utc": "2026-12-06T13:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "3095f8b491d0cce815bda5acdb9e8af8431876fc4a0946e45435455c6dbd93e6",
+      "p": [
+        0.45557157971750195,
+        0.27041653905310586,
+        0.2740118812293922
+      ],
+      "pick": "1",
+      "score": [
+        0,
+        0
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:03.400538+00:00",
+      "score_source_sha256": "7c37f290a50287c0f54308140c083e36e3dfc841ac822d213f53dd96655766ef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552243",
+      "league": "eredivisie",
+      "home": "Ajax",
+      "away": "Utrecht",
+      "kickoff_utc": "2026-12-06T13:30:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "5aab8f622461f2b32e44ba55cbe8a16e4e344d6fbb64cc53f4879ac79e034875",
+      "p": [
+        0.5670192515065345,
+        0.21021803395186334,
+        0.2227627145416016
+      ],
+      "pick": "1",
+      "score": [
+        4,
+        0
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:08.548205+00:00",
+      "score_source_sha256": "e558ee4d11b16a5de5bc28db792e46b8fe22b0866e5410c26ff592ad1088a1de"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552246",
+      "league": "eredivisie",
+      "home": "GO Ahead Eagles",
+      "away": "Twente",
+      "kickoff_utc": "2026-12-06T13:30:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "96e9ab4fe477884da313a78cc7a39212185fa45c7f3788ee62f25930f591610b",
+      "p": [
+        0.300715514528129,
+        0.23895427444335482,
+        0.4603302110285162
+      ],
+      "pick": "2",
+      "score": [
+        3,
+        2
+      ],
+      "actual": "1",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:08.548205+00:00",
+      "score_source_sha256": "e558ee4d11b16a5de5bc28db792e46b8fe22b0866e5410c26ff592ad1088a1de"
+    },
+    {
+      "fixture_id": "api-football:fixture:1550223",
+      "league": "seriea",
+      "home": "Lazio",
+      "away": "Atalanta",
+      "kickoff_utc": "2026-12-06T14:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "0c6ea9f3b67993e97f6d59a449bc33d0470687eda1f65273d660f0629d5562fe",
+      "p": [
+        0.3537339151038946,
+        0.2582051641212889,
+        0.38806092077481685
+      ],
+      "pick": "2",
+      "score": [
+        2,
+        2
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:05.931776+00:00",
+      "score_source_sha256": "b9018cdb69262a0c6c8e5f70d38c0a22e26866b9df9f6226f3095e54693379ba"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552845",
+      "league": "ligue1",
+      "home": "Estac Troyes",
+      "away": "Lyon",
+      "kickoff_utc": "2026-12-06T14:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "81d8c529ad389385fe17c2e6cd62c4a1a0e87d32c89fc7300e30ee54116bda75",
+      "p": [
+        0.2504664301964667,
+        0.23830176277099183,
+        0.5112318070325412
+      ],
+      "pick": "2",
+      "score": [
+        1,
+        2
+      ],
+      "actual": "2",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:07.867552+00:00",
+      "score_source_sha256": "2c98bfc9086587901a522ff5d35dc3eebfc40c37dfb221d56ae5bc902c500cef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1557501",
+      "league": "premier",
+      "home": "Everton",
+      "away": "Fulham",
+      "kickoff_utc": "2026-12-06T14:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "d5e6347a4ca80e543c870bfcfd2075c8a6805d5af4dad9e9b9ee8c21625950c4",
+      "p": [
+        0.390989321870425,
+        0.28870016164639983,
+        0.32031051648317527
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        2
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:04.418054+00:00",
+      "score_source_sha256": "c640316b5e42bfd74b502ab5d21fc5980153a4e9539cc63250e62074c49decda"
+    },
+    {
+      "fixture_id": "api-football:fixture:1557504",
+      "league": "premier",
+      "home": "Newcastle",
+      "away": "Sunderland",
+      "kickoff_utc": "2026-12-06T14:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "6703fa35835f57452fb9e0fed0d7229072c437c3d34af35e95cc7c83a0580e53",
+      "p": [
+        0.5453219415349466,
+        0.23991735136897746,
+        0.21476070709607653
+      ],
+      "pick": "1",
+      "score": [
+        0,
+        1
+      ],
+      "actual": "2",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:04.418054+00:00",
+      "score_source_sha256": "c640316b5e42bfd74b502ab5d21fc5980153a4e9539cc63250e62074c49decda"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575246",
+      "league": "bundesliga",
+      "home": "FC Schalke 04",
+      "away": "Borussia Dortmund",
+      "kickoff_utc": "2026-12-06T14:30:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "abb2f4ddbe79aa4401489df1277d04abe5c67f7b4c7e90ad3fcdce5a6f329c49",
+      "p": [
+        0.15289988961759723,
+        0.22197038345254128,
+        0.6251297269298619
+      ],
+      "pick": "2",
+      "score": [
+        0,
+        1
+      ],
+      "actual": "2",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:07.166128+00:00",
+      "score_source_sha256": "d1f4d3c0be521edd078675b6433fae661217ec8caab7de2ac8676db938929342"
+    },
+    {
+      "fixture_id": "api-football:fixture:1570474",
+      "league": "laliga",
+      "home": "Athletic Club",
+      "away": "Real Madrid",
+      "kickoff_utc": "2026-12-06T15:15:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "e21254c568e10bed021db903ddbaa262b5bc47bf547cdf7e8ca83669f06e742f",
+      "p": [
+        0.26237355133278334,
+        0.25581683946911266,
+        0.4818096091981038
+      ],
+      "pick": "2",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:05.182254+00:00",
+      "score_source_sha256": "146e4a4759aac8598b69ae873db7f8ee2242d6225d06ac5e68cd546456d11b63"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575557",
+      "league": "primeira",
+      "home": "Estrela",
+      "away": "GIL Vicente",
+      "kickoff_utc": "2026-12-06T15:30:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "6b526f8653fc124ada3f37b074694b049574bcd899792d6f43e4c831c1cf69ea",
+      "p": [
+        0.30948539794341035,
+        0.28018613056962743,
+        0.410328471486962
+      ],
+      "pick": "2",
+      "score": [
+        1,
+        0
+      ],
+      "actual": "1",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:09.427126+00:00",
+      "score_source_sha256": "1f3fb151b8d77f64e7c460617529d69ebe2a876e7179a59a8f1bcd3ed037d8ce"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575560",
+      "league": "primeira",
+      "home": "Rio Ave",
+      "away": "Casa Pia",
+      "kickoff_utc": "2026-12-06T15:30:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "2d3ab9a6c204ef5729601c2eeeac7142af04732d86d0ab1d522533199e826ab8",
+      "p": [
+        0.4135633074196044,
+        0.27755792049577116,
+        0.30887877208462466
+      ],
+      "pick": "1",
+      "score": [
+        2,
+        2
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:09.427126+00:00",
+      "score_source_sha256": "1f3fb151b8d77f64e7c460617529d69ebe2a876e7179a59a8f1bcd3ed037d8ce"
+    },
+    {
+      "fixture_id": "api-football:fixture:1584492",
+      "league": "superlig",
+      "home": "Trabzonspor",
+      "away": "Çorum FK",
+      "kickoff_utc": "2026-12-06T16:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "7a0c102472dd39f916f0499307ebdf28f0ae4c4266e5a31e674cfafd83e0bc95",
+      "p": [
+        0.6244190878469476,
+        0.18448672297743487,
+        0.19109418917561735
+      ],
+      "pick": "1",
+      "score": [
+        3,
+        0
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:03.400538+00:00",
+      "score_source_sha256": "7c37f290a50287c0f54308140c083e36e3dfc841ac822d213f53dd96655766ef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552842",
+      "league": "ligue1",
+      "home": "Rennes",
+      "away": "Stade Brestois 29",
+      "kickoff_utc": "2026-12-06T16:15:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "17734220d2374dbb4ba1ff950ee6748e54962ae8ce705da9ffb38b2fba7c0fad",
+      "p": [
+        0.4630684219296073,
+        0.23086906136728355,
+        0.30606251670310886
+      ],
+      "pick": "1",
+      "score": [
+        4,
+        3
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:07.867552+00:00",
+      "score_source_sha256": "2c98bfc9086587901a522ff5d35dc3eebfc40c37dfb221d56ae5bc902c500cef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1557506",
+      "league": "premier",
+      "home": "Tottenham",
+      "away": "Arsenal",
+      "kickoff_utc": "2026-12-06T16:30:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "2bc6c822645e496f9980283b128c9aca2b3b6aa1edce72f94e7caa832ed56635",
+      "p": [
+        0.19322155712901026,
+        0.2256773519019363,
+        0.5811010909690535
+      ],
+      "pick": "2",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:04.418054+00:00",
+      "score_source_sha256": "c640316b5e42bfd74b502ab5d21fc5980153a4e9539cc63250e62074c49decda"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575247",
+      "league": "bundesliga",
+      "home": "SV Elversberg",
+      "away": "VfB Stuttgart",
+      "kickoff_utc": "2026-12-06T16:30:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "4ac3c4241c039aed7a72df1178af9b4af506e66b872685a192a423970e3da299",
+      "p": [
+        0.25151997623915384,
+        0.19888962844339378,
+        0.5495903953174519
+      ],
+      "pick": "2",
+      "score": [
+        5,
+        2
+      ],
+      "actual": "1",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:07.166128+00:00",
+      "score_source_sha256": "d1f4d3c0be521edd078675b6433fae661217ec8caab7de2ac8676db938929342"
+    },
+    {
+      "fixture_id": "api-football:fixture:1550222",
+      "league": "seriea",
+      "home": "Juventus",
+      "away": "Udinese",
+      "kickoff_utc": "2026-12-06T17:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "b8b5431ed819190d7ecbfd7e935f9eaa44d103ee7fb3f028fbddda14c6e76970",
+      "p": [
+        0.6144819839751368,
+        0.23118816753722596,
+        0.1543298484876372
+      ],
+      "pick": "1",
+      "score": [
+        4,
+        0
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:05.931776+00:00",
+      "score_source_sha256": "b9018cdb69262a0c6c8e5f70d38c0a22e26866b9df9f6226f3095e54693379ba"
+    },
+    {
+      "fixture_id": "api-football:fixture:1570477",
+      "league": "laliga",
+      "home": "Getafe",
+      "away": "Valencia",
+      "kickoff_utc": "2026-12-06T17:30:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "93d9b39e9c0498ae36441d54d2626caf6546b765e5f9579728b7769bc4887672",
+      "p": [
+        0.3941574930866925,
+        0.31713065079759234,
+        0.2887118561157146
+      ],
+      "pick": "1",
+      "score": [
+        0,
+        3
+      ],
+      "actual": "2",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:05.182254+00:00",
+      "score_source_sha256": "146e4a4759aac8598b69ae873db7f8ee2242d6225d06ac5e68cd546456d11b63"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575556",
+      "league": "primeira",
+      "home": "Estoril",
+      "away": "Vitória SC",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "50e63f9241b94df13fa0e48ec2150fcd6b029e9e22453ced0b66a917e04d3b87",
+      "p": [
+        0.3569483675623725,
+        0.24945077232795673,
+        0.39360086010967066
+      ],
+      "pick": "2",
+      "score": [
+        0,
+        0
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:09.427126+00:00",
+      "score_source_sha256": "1f3fb151b8d77f64e7c460617529d69ebe2a876e7179a59a8f1bcd3ed037d8ce"
+    },
+    {
+      "fixture_id": "api-football:fixture:1550217",
+      "league": "seriea",
+      "home": "AC Milan",
+      "away": "Parma",
+      "kickoff_utc": "2026-12-06T19:45:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "838199a197902cb3d05cc20223ff9db889b78eb6592c0ab715e9162848fd5c46",
+      "p": [
+        0.6519404450273368,
+        0.20668247981471138,
+        0.14137707515795173
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        0
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:05.931776+00:00",
+      "score_source_sha256": "b9018cdb69262a0c6c8e5f70d38c0a22e26866b9df9f6226f3095e54693379ba"
+    },
+    {
+      "fixture_id": "api-football:fixture:1552839",
+      "league": "ligue1",
+      "home": "Marseille",
+      "away": "Nice",
+      "kickoff_utc": "2026-12-06T19:45:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "ceb8c9823498f091b53bc80b0aba24c2810bea6f4752c6f6716cf6a35bb468b2",
+      "p": [
+        0.5178444849789572,
+        0.2290681770025589,
+        0.2530873380184838
+      ],
+      "pick": "1",
+      "score": [
+        1,
+        0
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:07.867552+00:00",
+      "score_source_sha256": "2c98bfc9086587901a522ff5d35dc3eebfc40c37dfb221d56ae5bc902c500cef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1570475",
+      "league": "laliga",
+      "home": "Atletico Madrid",
+      "away": "Real Betis",
+      "kickoff_utc": "2026-12-06T20:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "1f48baa91350f93efc7ee6a4c7340b9781f9eedb632914af579aa85069fdee17",
+      "p": [
+        0.581420279976166,
+        0.22460367768232262,
+        0.19397604234151142
+      ],
+      "pick": "1",
+      "score": [
+        5,
+        6
+      ],
+      "actual": "2",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:05.182254+00:00",
+      "score_source_sha256": "146e4a4759aac8598b69ae873db7f8ee2242d6225d06ac5e68cd546456d11b63"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575558",
+      "league": "primeira",
+      "home": "Famalicao",
+      "away": "Academico Viseu",
+      "kickoff_utc": "2026-12-06T20:30:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "de9e45a7e3b2174d8de6d56e13e0a81587bb70c1fd4925910a0313369529f307",
+      "p": [
+        0.41028376319233895,
+        0.2886225637367209,
+        0.30109367307094015
+      ],
+      "pick": "1",
+      "score": [
+        3,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:09.427126+00:00",
+      "score_source_sha256": "1f3fb151b8d77f64e7c460617529d69ebe2a876e7179a59a8f1bcd3ed037d8ce"
+    },
+    {
+      "fixture_id": "api-football:fixture:1584490",
+      "league": "superlig",
+      "home": "Kasımpaşa",
+      "away": "Göztepe",
+      "kickoff_utc": "2026-12-07T17:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "b41f668d5f735c9d882bbad04fa4415bd595b03df6169c0b0c2819685acbb7d7",
+      "p": [
+        0.3649605722299402,
+        0.24591848663718624,
+        0.38912094113287354
+      ],
+      "pick": "2",
+      "score": [
+        1,
+        1
+      ],
+      "actual": "X",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:03.400538+00:00",
+      "score_source_sha256": "7c37f290a50287c0f54308140c083e36e3dfc841ac822d213f53dd96655766ef"
+    },
+    {
+      "fixture_id": "api-football:fixture:1550226",
+      "league": "seriea",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "kickoff_utc": "2026-12-07T17:30:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "a576c3eb49d9fe883a216f76aeeff1bc3de4b063aa53d98523ad5978f6a57a22",
+      "p": [
+        0.3474926485441467,
+        0.26782420367659376,
+        0.3846831477792596
+      ],
+      "pick": "2",
+      "score": [
+        2,
+        1
+      ],
+      "actual": "1",
+      "hit": false,
+      "score_observed_at_utc": "2026-12-08T17:00:05.931776+00:00",
+      "score_source_sha256": "b9018cdb69262a0c6c8e5f70d38c0a22e26866b9df9f6226f3095e54693379ba"
+    },
+    {
+      "fixture_id": "api-football:fixture:1550219",
+      "league": "seriea",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "kickoff_utc": "2026-12-07T19:45:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "1087808d16e86042020d18c9e8c58d93877df4321e3e2ac95a4d524a0593cb17",
+      "p": [
+        0.548646135241885,
+        0.23584354170538752,
+        0.21551032305272783
+      ],
+      "pick": "1",
+      "score": [
+        3,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:05.931776+00:00",
+      "score_source_sha256": "b9018cdb69262a0c6c8e5f70d38c0a22e26866b9df9f6226f3095e54693379ba"
+    },
+    {
+      "fixture_id": "api-football:fixture:1570481",
+      "league": "laliga",
+      "home": "Sevilla",
+      "away": "Malaga",
+      "kickoff_utc": "2026-12-07T20:00:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "d3487957dd33d68f3c834771006acda0ed7e83140252bc1be589da5432844ff1",
+      "p": [
+        0.6006495183680992,
+        0.2194644924591624,
+        0.17988598917273843
+      ],
+      "pick": "1",
+      "score": [
+        6,
+        1
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:05.182254+00:00",
+      "score_source_sha256": "146e4a4759aac8598b69ae873db7f8ee2242d6225d06ac5e68cd546456d11b63"
+    },
+    {
+      "fixture_id": "api-football:fixture:1575554",
+      "league": "primeira",
+      "home": "Alverca",
+      "away": "Moreirense",
+      "kickoff_utc": "2026-12-07T20:15:00+00:00",
+      "frozen_at_utc": "2026-12-03T05:50:45.217851+00:00",
+      "horizon": "EARLY_24_TO_168H",
+      "record_sha256": "83b0726e0a58eab3b7a341acd435052887a823480945061900364df73e9c8ff0",
+      "p": [
+        0.40336042146273304,
+        0.2788090687947153,
+        0.31783050974255184
+      ],
+      "pick": "1",
+      "score": [
+        4,
+        2
+      ],
+      "actual": "1",
+      "hit": true,
+      "score_observed_at_utc": "2026-12-08T17:00:09.427126+00:00",
+      "score_source_sha256": "1f3fb151b8d77f64e7c460617529d69ebe2a876e7179a59a8f1bcd3ed037d8ce"
     }
   ]
 }

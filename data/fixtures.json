@@ -2,804 +2,12 @@
   "schema": "bo-fixtures/v1",
   "source": "API_FOOTBALL_SILVER",
   "publication_state": "VERIFIED_SCHEDULE_SNAPSHOT",
-  "snapshot_at_utc": "2026-12-03T17:00:12.660956+00:00",
+  "snapshot_at_utc": "2026-12-08T17:00:11.014850+00:00",
   "coverage": {
-    "start_utc_date": "2026-12-03",
-    "end_exclusive_utc_date": "2026-12-24"
+    "start_utc_date": "2026-12-08",
+    "end_exclusive_utc_date": "2026-12-29"
   },
   "fixtures": [
-    {
-      "id": "api-football:fixture:1557496",
-      "league": "premier",
-      "kickoff_utc": "2026-12-03T20:00:00+00:00",
-      "home": "Tottenham",
-      "away": "Fulham",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
-    },
-    {
-      "id": "api-football:fixture:1584488",
-      "league": "superlig",
-      "kickoff_utc": "2026-12-04T17:00:00+00:00",
-      "home": "Galatasaray",
-      "away": "Rizespor",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552250",
-      "league": "eredivisie",
-      "kickoff_utc": "2026-12-04T19:00:00+00:00",
-      "home": "Telstar",
-      "away": "Groningen",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575239",
-      "league": "bundesliga",
-      "kickoff_utc": "2026-12-04T19:30:00+00:00",
-      "home": "Bayern München",
-      "away": "SC Paderborn 07",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
-    },
-    {
-      "id": "api-football:fixture:1550218",
-      "league": "seriea",
-      "kickoff_utc": "2026-12-04T19:45:00+00:00",
-      "home": "Bologna",
-      "away": "AS Roma",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552844",
-      "league": "ligue1",
-      "kickoff_utc": "2026-12-04T19:45:00+00:00",
-      "home": "Toulouse",
-      "away": "Paris Saint Germain",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
-    },
-    {
-      "id": "api-football:fixture:1563307",
-      "league": "championship",
-      "kickoff_utc": "2026-12-04T20:00:00+00:00",
-      "home": "Sheffield Utd",
-      "away": "West Ham",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570473",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-04T20:00:00+00:00",
-      "home": "Alaves",
-      "away": "Espanyol",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575562",
-      "league": "primeira",
-      "kickoff_utc": "2026-12-04T20:15:00+00:00",
-      "home": "Sporting CP",
-      "away": "Maritimo",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
-    },
-    {
-      "id": "api-football:fixture:1584491",
-      "league": "superlig",
-      "kickoff_utc": "2026-12-05T10:30:00+00:00",
-      "home": "Konyaspor",
-      "away": "Gaziantep FK",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
-    },
-    {
-      "id": "api-football:fixture:1557500",
-      "league": "premier",
-      "kickoff_utc": "2026-12-05T12:30:00+00:00",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
-    },
-    {
-      "id": "api-football:fixture:1563299",
-      "league": "championship",
-      "kickoff_utc": "2026-12-05T12:30:00+00:00",
-      "home": "Bolton",
-      "away": "Blackburn",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
-    },
-    {
-      "id": "api-football:fixture:1563300",
-      "league": "championship",
-      "kickoff_utc": "2026-12-05T12:30:00+00:00",
-      "home": "Bristol City",
-      "away": "Swansea",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
-    },
-    {
-      "id": "api-football:fixture:1563304",
-      "league": "championship",
-      "kickoff_utc": "2026-12-05T12:30:00+00:00",
-      "home": "Middlesbrough",
-      "away": "Derby",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
-    },
-    {
-      "id": "api-football:fixture:1563309",
-      "league": "championship",
-      "kickoff_utc": "2026-12-05T12:30:00+00:00",
-      "home": "Watford",
-      "away": "Millwall",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570479",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-05T13:00:00+00:00",
-      "home": "Racing Santander",
-      "away": "Deportivo La Coruna",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1584484",
-      "league": "superlig",
-      "kickoff_utc": "2026-12-05T13:00:00+00:00",
-      "home": "Amed",
-      "away": "Alanyaspor",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
-    },
-    {
-      "id": "api-football:fixture:1550224",
-      "league": "seriea",
-      "kickoff_utc": "2026-12-05T14:00:00+00:00",
-      "home": "Monza",
-      "away": "Como",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575240",
-      "league": "bundesliga",
-      "kickoff_utc": "2026-12-05T14:30:00+00:00",
-      "home": "RB Leipzig",
-      "away": "FSV Mainz 05",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575241",
-      "league": "bundesliga",
-      "kickoff_utc": "2026-12-05T14:30:00+00:00",
-      "home": "Bayer Leverkusen",
-      "away": "Borussia Mönchengladbach",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575242",
-      "league": "bundesliga",
-      "kickoff_utc": "2026-12-05T14:30:00+00:00",
-      "home": "SC Freiburg",
-      "away": "1899 Hoffenheim",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575244",
-      "league": "bundesliga",
-      "kickoff_utc": "2026-12-05T14:30:00+00:00",
-      "home": "FC Augsburg",
-      "away": "1. FC Köln",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575245",
-      "league": "bundesliga",
-      "kickoff_utc": "2026-12-05T14:30:00+00:00",
-      "home": "Union Berlin",
-      "away": "Hamburger SV",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
-    },
-    {
-      "id": "api-football:fixture:1557497",
-      "league": "premier",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Aston Villa",
-      "away": "Crystal Palace",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
-    },
-    {
-      "id": "api-football:fixture:1557498",
-      "league": "premier",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Bournemouth",
-      "away": "Hull City",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
-    },
-    {
-      "id": "api-football:fixture:1557502",
-      "league": "premier",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Leeds",
-      "away": "Ipswich",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
-    },
-    {
-      "id": "api-football:fixture:1557503",
-      "league": "premier",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Manchester United",
-      "away": "Coventry",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
-    },
-    {
-      "id": "api-football:fixture:1563302",
-      "league": "championship",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Cardiff",
-      "away": "Lincoln",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
-    },
-    {
-      "id": "api-football:fixture:1563303",
-      "league": "championship",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Charlton",
-      "away": "Birmingham",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
-    },
-    {
-      "id": "api-football:fixture:1563305",
-      "league": "championship",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Norwich",
-      "away": "Wrexham",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
-    },
-    {
-      "id": "api-football:fixture:1563306",
-      "league": "championship",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Portsmouth",
-      "away": "West Brom",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
-    },
-    {
-      "id": "api-football:fixture:1563308",
-      "league": "championship",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Stoke City",
-      "away": "QPR",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
-    },
-    {
-      "id": "api-football:fixture:1563310",
-      "league": "championship",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Wolves",
-      "away": "Southampton",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570480",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-05T15:15:00+00:00",
-      "home": "Rayo Vallecano",
-      "away": "Levante",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552251",
-      "league": "eredivisie",
-      "kickoff_utc": "2026-12-05T15:30:00+00:00",
-      "home": "Willem II",
-      "away": "Feyenoord",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575559",
-      "league": "primeira",
-      "kickoff_utc": "2026-12-05T15:30:00+00:00",
-      "home": "Nacional",
-      "away": "Benfica",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
-    },
-    {
-      "id": "api-football:fixture:1584485",
-      "league": "superlig",
-      "kickoff_utc": "2026-12-05T16:00:00+00:00",
-      "home": "Başakşehir",
-      "away": "Fenerbahçe",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552838",
-      "league": "ligue1",
-      "kickoff_utc": "2026-12-05T16:15:00+00:00",
-      "home": "Lille",
-      "away": "Auxerre",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
-    },
-    {
-      "id": "api-football:fixture:1550220",
-      "league": "seriea",
-      "kickoff_utc": "2026-12-05T17:00:00+00:00",
-      "home": "Frosinone",
-      "away": "Inter",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
-    },
-    {
-      "id": "api-football:fixture:1557505",
-      "league": "premier",
-      "kickoff_utc": "2026-12-05T17:30:00+00:00",
-      "home": "Nottingham Forest",
-      "away": "Brighton",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570482",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-05T17:30:00+00:00",
-      "home": "Villarreal",
-      "away": "Real Sociedad",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575243",
-      "league": "bundesliga",
-      "kickoff_utc": "2026-12-05T17:30:00+00:00",
-      "home": "Eintracht Frankfurt",
-      "away": "Werder Bremen",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552249",
-      "league": "eredivisie",
-      "kickoff_utc": "2026-12-05T17:45:00+00:00",
-      "home": "Sparta Rotterdam",
-      "away": "NEC Nijmegen",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575561",
-      "league": "primeira",
-      "kickoff_utc": "2026-12-05T18:00:00+00:00",
-      "home": "Santa Clara",
-      "away": "FC Porto",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552244",
-      "league": "eredivisie",
-      "kickoff_utc": "2026-12-05T19:00:00+00:00",
-      "home": "AZ Alkmaar",
-      "away": "PSV Eindhoven",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
-    },
-    {
-      "id": "api-football:fixture:1550225",
-      "league": "seriea",
-      "kickoff_utc": "2026-12-05T19:45:00+00:00",
-      "home": "Napoli",
-      "away": "Lecce",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552837",
-      "league": "ligue1",
-      "kickoff_utc": "2026-12-05T19:45:00+00:00",
-      "home": "Lens",
-      "away": "Le Havre",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552840",
-      "league": "ligue1",
-      "kickoff_utc": "2026-12-05T19:45:00+00:00",
-      "home": "Monaco",
-      "away": "Angers",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552841",
-      "league": "ligue1",
-      "kickoff_utc": "2026-12-05T19:45:00+00:00",
-      "home": "Paris FC",
-      "away": "Le Mans",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552843",
-      "league": "ligue1",
-      "kickoff_utc": "2026-12-05T19:45:00+00:00",
-      "home": "Strasbourg",
-      "away": "Lorient",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552248",
-      "league": "eredivisie",
-      "kickoff_utc": "2026-12-05T20:00:00+00:00",
-      "home": "Fortuna Sittard",
-      "away": "PEC Zwolle",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
-    },
-    {
-      "id": "api-football:fixture:1557499",
-      "league": "premier",
-      "kickoff_utc": "2026-12-05T20:00:00+00:00",
-      "home": "Brentford",
-      "away": "Manchester City",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570476",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-05T20:00:00+00:00",
-      "home": "Barcelona",
-      "away": "Celta Vigo",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575555",
-      "league": "primeira",
-      "kickoff_utc": "2026-12-05T20:30:00+00:00",
-      "home": "SC Braga",
-      "away": "Arouca",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
-    },
-    {
-      "id": "api-football:fixture:1584487",
-      "league": "superlig",
-      "kickoff_utc": "2026-12-06T10:30:00+00:00",
-      "home": "Erzurumspor FK",
-      "away": "Kocaelispor",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552247",
-      "league": "eredivisie",
-      "kickoff_utc": "2026-12-06T11:15:00+00:00",
-      "home": "Heerenveen",
-      "away": "Cambuur",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
-    },
-    {
-      "id": "api-football:fixture:1550221",
-      "league": "seriea",
-      "kickoff_utc": "2026-12-06T11:30:00+00:00",
-      "home": "Genoa",
-      "away": "Torino",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
-    },
-    {
-      "id": "api-football:fixture:1563301",
-      "league": "championship",
-      "kickoff_utc": "2026-12-06T12:00:00+00:00",
-      "home": "Burnley",
-      "away": "Preston",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570478",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-06T13:00:00+00:00",
-      "home": "Osasuna",
-      "away": "Elche",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1584486",
-      "league": "superlig",
-      "kickoff_utc": "2026-12-06T13:00:00+00:00",
-      "home": "Beşiktaş",
-      "away": "Samsunspor",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
-    },
-    {
-      "id": "api-football:fixture:1584489",
-      "league": "superlig",
-      "kickoff_utc": "2026-12-06T13:00:00+00:00",
-      "home": "Gençlerbirliği S.K.",
-      "away": "Eyüpspor",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552243",
-      "league": "eredivisie",
-      "kickoff_utc": "2026-12-06T13:30:00+00:00",
-      "home": "Ajax",
-      "away": "Utrecht",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552246",
-      "league": "eredivisie",
-      "kickoff_utc": "2026-12-06T13:30:00+00:00",
-      "home": "GO Ahead Eagles",
-      "away": "Twente",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
-    },
-    {
-      "id": "api-football:fixture:1550223",
-      "league": "seriea",
-      "kickoff_utc": "2026-12-06T14:00:00+00:00",
-      "home": "Lazio",
-      "away": "Atalanta",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552845",
-      "league": "ligue1",
-      "kickoff_utc": "2026-12-06T14:00:00+00:00",
-      "home": "Estac Troyes",
-      "away": "Lyon",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
-    },
-    {
-      "id": "api-football:fixture:1557501",
-      "league": "premier",
-      "kickoff_utc": "2026-12-06T14:00:00+00:00",
-      "home": "Everton",
-      "away": "Fulham",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
-    },
-    {
-      "id": "api-football:fixture:1557504",
-      "league": "premier",
-      "kickoff_utc": "2026-12-06T14:00:00+00:00",
-      "home": "Newcastle",
-      "away": "Sunderland",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575246",
-      "league": "bundesliga",
-      "kickoff_utc": "2026-12-06T14:30:00+00:00",
-      "home": "FC Schalke 04",
-      "away": "Borussia Dortmund",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570474",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-06T15:15:00+00:00",
-      "home": "Athletic Club",
-      "away": "Real Madrid",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575557",
-      "league": "primeira",
-      "kickoff_utc": "2026-12-06T15:30:00+00:00",
-      "home": "Estrela",
-      "away": "GIL Vicente",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575560",
-      "league": "primeira",
-      "kickoff_utc": "2026-12-06T15:30:00+00:00",
-      "home": "Rio Ave",
-      "away": "Casa Pia",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552245",
-      "league": "eredivisie",
-      "kickoff_utc": "2026-12-06T15:45:00+00:00",
-      "home": "ADO Den Haag",
-      "away": "Excelsior",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
-    },
-    {
-      "id": "api-football:fixture:1584492",
-      "league": "superlig",
-      "kickoff_utc": "2026-12-06T16:00:00+00:00",
-      "home": "Trabzonspor",
-      "away": "Çorum FK",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552842",
-      "league": "ligue1",
-      "kickoff_utc": "2026-12-06T16:15:00+00:00",
-      "home": "Rennes",
-      "away": "Stade Brestois 29",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
-    },
-    {
-      "id": "api-football:fixture:1557506",
-      "league": "premier",
-      "kickoff_utc": "2026-12-06T16:30:00+00:00",
-      "home": "Tottenham",
-      "away": "Arsenal",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575247",
-      "league": "bundesliga",
-      "kickoff_utc": "2026-12-06T16:30:00+00:00",
-      "home": "SV Elversberg",
-      "away": "VfB Stuttgart",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
-    },
-    {
-      "id": "api-football:fixture:1550222",
-      "league": "seriea",
-      "kickoff_utc": "2026-12-06T17:00:00+00:00",
-      "home": "Juventus",
-      "away": "Udinese",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570477",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-06T17:30:00+00:00",
-      "home": "Getafe",
-      "away": "Valencia",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575556",
-      "league": "primeira",
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "home": "Estoril",
-      "away": "Vitória SC",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
-    },
-    {
-      "id": "api-football:fixture:1550217",
-      "league": "seriea",
-      "kickoff_utc": "2026-12-06T19:45:00+00:00",
-      "home": "AC Milan",
-      "away": "Parma",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
-    },
-    {
-      "id": "api-football:fixture:1552839",
-      "league": "ligue1",
-      "kickoff_utc": "2026-12-06T19:45:00+00:00",
-      "home": "Marseille",
-      "away": "Nice",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570475",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-06T20:00:00+00:00",
-      "home": "Atletico Madrid",
-      "away": "Real Betis",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575558",
-      "league": "primeira",
-      "kickoff_utc": "2026-12-06T20:30:00+00:00",
-      "home": "Famalicao",
-      "away": "Academico Viseu",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
-    },
-    {
-      "id": "api-football:fixture:1584490",
-      "league": "superlig",
-      "kickoff_utc": "2026-12-07T17:00:00+00:00",
-      "home": "Kasımpaşa",
-      "away": "Göztepe",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
-    },
-    {
-      "id": "api-football:fixture:1550226",
-      "league": "seriea",
-      "kickoff_utc": "2026-12-07T17:30:00+00:00",
-      "home": "Venezia",
-      "away": "Sassuolo",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
-    },
-    {
-      "id": "api-football:fixture:1550219",
-      "league": "seriea",
-      "kickoff_utc": "2026-12-07T19:45:00+00:00",
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570481",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-07T20:00:00+00:00",
-      "home": "Sevilla",
-      "away": "Malaga",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1575554",
-      "league": "primeira",
-      "kickoff_utc": "2026-12-07T20:15:00+00:00",
-      "home": "Alverca",
-      "away": "Moreirense",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
-    },
     {
       "id": "api-football:fixture:1563312",
       "league": "championship",
@@ -807,7 +15,7 @@
       "home": "Blackburn",
       "away": "Norwich",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563313",
@@ -816,7 +24,7 @@
       "home": "Millwall",
       "away": "Sheffield Utd",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563314",
@@ -825,7 +33,7 @@
       "home": "QPR",
       "away": "Wolves",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563315",
@@ -834,7 +42,7 @@
       "home": "Swansea",
       "away": "Bolton",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563316",
@@ -843,7 +51,7 @@
       "home": "West Brom",
       "away": "Cardiff",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563318",
@@ -852,7 +60,7 @@
       "home": "Wrexham",
       "away": "Charlton",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563311",
@@ -861,7 +69,7 @@
       "home": "Birmingham",
       "away": "Watford",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563317",
@@ -870,7 +78,16 @@
       "home": "West Ham",
       "away": "Middlesbrough",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570410",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-09T19:00:00+00:00",
+      "home": "Rayo Vallecano",
+      "away": "Athletic Club",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1563319",
@@ -879,7 +96,7 @@
       "home": "Derby",
       "away": "Bristol City",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563320",
@@ -888,7 +105,7 @@
       "home": "Lincoln",
       "away": "Stoke City",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563321",
@@ -897,7 +114,7 @@
       "home": "Preston",
       "away": "Portsmouth",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563322",
@@ -906,7 +123,7 @@
       "home": "Southampton",
       "away": "Burnley",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1584494",
@@ -915,7 +132,7 @@
       "home": "Çorum FK",
       "away": "Amed",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1575253",
@@ -924,7 +141,7 @@
       "home": "Hamburger SV",
       "away": "FC Schalke 04",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1550236",
@@ -933,7 +150,7 @@
       "home": "Udinese",
       "away": "Frosinone",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1552847",
@@ -942,7 +159,7 @@
       "home": "Auxerre",
       "away": "Toulouse",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.867552+00:00"
     },
     {
       "id": "api-football:fixture:1558701",
@@ -951,7 +168,7 @@
       "home": "Genk",
       "away": "OH Leuven",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
     },
     {
       "id": "api-football:fixture:1563324",
@@ -960,7 +177,16 @@
       "home": "Bolton",
       "away": "Wrexham",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570486",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-11T20:00:00+00:00",
+      "home": "Elche",
+      "away": "Sevilla",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1575563",
@@ -969,7 +195,7 @@
       "home": "Academico Viseu",
       "away": "Arouca",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1584495",
@@ -978,7 +204,7 @@
       "home": "Erzurumspor FK",
       "away": "Kasımpaşa",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1563329",
@@ -987,7 +213,7 @@
       "home": "Preston",
       "away": "Middlesbrough",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563330",
@@ -996,7 +222,7 @@
       "home": "QPR",
       "away": "Watford",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563332",
@@ -1005,7 +231,16 @@
       "home": "Stoke City",
       "away": "West Brom",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570488",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-12T13:00:00+00:00",
+      "home": "Levante",
+      "away": "Alaves",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1584493",
@@ -1014,7 +249,7 @@
       "home": "Alanyaspor",
       "away": "Samsunspor",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1550228",
@@ -1023,7 +258,7 @@
       "home": "Cagliari",
       "away": "Venezia",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1575250",
@@ -1032,7 +267,7 @@
       "home": "Borussia Dortmund",
       "away": "FC Augsburg",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1575251",
@@ -1041,7 +276,7 @@
       "home": "VfB Stuttgart",
       "away": "Union Berlin",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1575254",
@@ -1050,7 +285,7 @@
       "home": "1. FC Köln",
       "away": "RB Leipzig",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1575256",
@@ -1059,7 +294,7 @@
       "home": "SC Paderborn 07",
       "away": "SV Elversberg",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1557511",
@@ -1068,7 +303,7 @@
       "home": "Fulham",
       "away": "Brentford",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1557513",
@@ -1077,7 +312,7 @@
       "home": "Ipswich",
       "away": "Newcastle",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1557514",
@@ -1086,7 +321,7 @@
       "home": "Liverpool",
       "away": "Leeds",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1558703",
@@ -1095,7 +330,7 @@
       "home": "Kortrijk",
       "away": "Lommel United",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
     },
     {
       "id": "api-football:fixture:1563323",
@@ -1104,7 +339,7 @@
       "home": "Blackburn",
       "away": "Derby",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563325",
@@ -1113,7 +348,7 @@
       "home": "Cardiff",
       "away": "Southampton",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563326",
@@ -1122,7 +357,7 @@
       "home": "Charlton",
       "away": "Swansea",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563328",
@@ -1131,7 +366,7 @@
       "home": "Portsmouth",
       "away": "Birmingham",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563331",
@@ -1140,7 +375,7 @@
       "home": "Sheffield Utd",
       "away": "Burnley",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563333",
@@ -1149,7 +384,7 @@
       "home": "West Ham",
       "away": "Bristol City",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563334",
@@ -1158,7 +393,16 @@
       "home": "Wolves",
       "away": "Millwall",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570492",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-12T15:15:00+00:00",
+      "home": "Villarreal",
+      "away": "Rayo Vallecano",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1552258",
@@ -1167,7 +411,7 @@
       "home": "Utrecht",
       "away": "Fortuna Sittard",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1575566",
@@ -1176,7 +420,7 @@
       "home": "Estoril",
       "away": "Santa Clara",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1584496",
@@ -1185,7 +429,7 @@
       "home": "Eyüpspor",
       "away": "Galatasaray",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1552852",
@@ -1194,7 +438,7 @@
       "home": "Paris Saint Germain",
       "away": "Paris FC",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.867552+00:00"
     },
     {
       "id": "api-football:fixture:1550233",
@@ -1203,7 +447,7 @@
       "home": "Lecce",
       "away": "Sassuolo",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1558705",
@@ -1212,7 +456,7 @@
       "home": "RAAL La Louvière",
       "away": "Antwerp",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
     },
     {
       "id": "api-football:fixture:1557515",
@@ -1221,7 +465,16 @@
       "home": "Manchester City",
       "away": "Chelsea",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570489",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-12T17:30:00+00:00",
+      "home": "Malaga",
+      "away": "Barcelona",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1575249",
@@ -1230,7 +483,7 @@
       "home": "Borussia Mönchengladbach",
       "away": "Eintracht Frankfurt",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1552255",
@@ -1239,7 +492,7 @@
       "home": "Heerenveen",
       "away": "GO Ahead Eagles",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1575569",
@@ -1248,7 +501,7 @@
       "home": "Maritimo",
       "away": "Rio Ave",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1550229",
@@ -1257,7 +510,7 @@
       "home": "Como",
       "away": "Bologna",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1552846",
@@ -1266,7 +519,7 @@
       "home": "Angers",
       "away": "Strasbourg",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.867552+00:00"
     },
     {
       "id": "api-football:fixture:1552848",
@@ -1275,7 +528,7 @@
       "home": "Stade Brestois 29",
       "away": "Estac Troyes",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.867552+00:00"
     },
     {
       "id": "api-football:fixture:1552849",
@@ -1284,7 +537,7 @@
       "home": "Le Havre",
       "away": "Le Mans",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.867552+00:00"
     },
     {
       "id": "api-football:fixture:1552851",
@@ -1293,7 +546,7 @@
       "home": "Nice",
       "away": "Lens",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.867552+00:00"
     },
     {
       "id": "api-football:fixture:1558699",
@@ -1302,7 +555,7 @@
       "home": "SK Beveren",
       "away": "Cercle Brugge",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
     },
     {
       "id": "api-football:fixture:1558706",
@@ -1311,7 +564,7 @@
       "home": "Zulte Waregem",
       "away": "Standard Liege",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
     },
     {
       "id": "api-football:fixture:1552260",
@@ -1320,7 +573,16 @@
       "home": "PEC Zwolle",
       "away": "Excelsior",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570484",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-12T20:00:00+00:00",
+      "home": "Real Betis",
+      "away": "Racing Santander",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1575568",
@@ -1329,7 +591,7 @@
       "home": "GIL Vicente",
       "away": "Sporting CP",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1584500",
@@ -1338,7 +600,7 @@
       "home": "Kocaelispor",
       "away": "Gençlerbirliği S.K.",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1552256",
@@ -1347,7 +609,7 @@
       "home": "PSV Eindhoven",
       "away": "Telstar",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1550232",
@@ -1356,7 +618,7 @@
       "home": "Lazio",
       "away": "AS Roma",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1558698",
@@ -1365,7 +627,16 @@
       "home": "Anderlecht",
       "away": "Charleroi",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570483",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-13T13:00:00+00:00",
+      "home": "Atletico Madrid",
+      "away": "Valencia",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1584499",
@@ -1374,7 +645,7 @@
       "home": "Göztepe",
       "away": "Konyaspor",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1584501",
@@ -1383,7 +654,7 @@
       "home": "Rizespor",
       "away": "Başakşehir",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1552254",
@@ -1392,7 +663,7 @@
       "home": "Groningen",
       "away": "Feyenoord",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1552259",
@@ -1401,7 +672,7 @@
       "home": "Willem II",
       "away": "ADO Den Haag",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1550230",
@@ -1410,7 +681,7 @@
       "home": "Inter",
       "away": "Torino",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1552850",
@@ -1419,7 +690,7 @@
       "home": "Lorient",
       "away": "Lille",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.867552+00:00"
     },
     {
       "id": "api-football:fixture:1557507",
@@ -1428,7 +699,7 @@
       "home": "Arsenal",
       "away": "Bournemouth",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1557508",
@@ -1437,7 +708,7 @@
       "home": "Brighton",
       "away": "Everton",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1557516",
@@ -1446,7 +717,7 @@
       "home": "Sunderland",
       "away": "Nottingham Forest",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1563327",
@@ -1455,7 +726,7 @@
       "home": "Lincoln",
       "away": "Norwich",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1575252",
@@ -1464,7 +735,7 @@
       "home": "FSV Mainz 05",
       "away": "SC Freiburg",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1558700",
@@ -1473,7 +744,16 @@
       "home": "Club Brugge KV",
       "away": "KVC Westerlo",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570485",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-13T15:15:00+00:00",
+      "home": "Deportivo La Coruna",
+      "away": "Athletic Club",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1575565",
@@ -1482,7 +762,7 @@
       "home": "Casa Pia",
       "away": "Nacional",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1575570",
@@ -1491,7 +771,7 @@
       "home": "Moreirense",
       "away": "Famalicao",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1552253",
@@ -1500,7 +780,7 @@
       "home": "AZ Alkmaar",
       "away": "NEC Nijmegen",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1552257",
@@ -1509,97 +789,7 @@
       "home": "Twente",
       "away": "Sparta Rotterdam",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570483",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-13T16:00:00+00:00",
-      "home": "Atletico Madrid",
-      "away": "Valencia",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570484",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-13T16:00:00+00:00",
-      "home": "Real Betis",
-      "away": "Racing Santander",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570485",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-13T16:00:00+00:00",
-      "home": "Deportivo La Coruna",
-      "away": "Athletic Club",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570486",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-13T16:00:00+00:00",
-      "home": "Elche",
-      "away": "Sevilla",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570487",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-13T16:00:00+00:00",
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570488",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-13T16:00:00+00:00",
-      "home": "Levante",
-      "away": "Alaves",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570489",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-13T16:00:00+00:00",
-      "home": "Malaga",
-      "away": "Barcelona",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570490",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-13T16:00:00+00:00",
-      "home": "Real Madrid",
-      "away": "Osasuna",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570491",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-13T16:00:00+00:00",
-      "home": "Real Sociedad",
-      "away": "Getafe",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570492",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-13T16:00:00+00:00",
-      "home": "Villarreal",
-      "away": "Rayo Vallecano",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1584497",
@@ -1608,7 +798,7 @@
       "home": "Fenerbahçe",
       "away": "Trabzonspor",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1552853",
@@ -1617,7 +807,7 @@
       "home": "Rennes",
       "away": "Monaco",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.867552+00:00"
     },
     {
       "id": "api-football:fixture:1557509",
@@ -1626,7 +816,7 @@
       "home": "Coventry",
       "away": "Aston Villa",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1575248",
@@ -1635,7 +825,7 @@
       "home": "1899 Hoffenheim",
       "away": "Bayern München",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1550235",
@@ -1644,7 +834,7 @@
       "home": "Parma",
       "away": "Fiorentina",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1558704",
@@ -1653,7 +843,16 @@
       "home": "KV Mechelen",
       "away": "Union St. Gilloise",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570491",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-13T17:30:00+00:00",
+      "home": "Real Sociedad",
+      "away": "Getafe",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1575571",
@@ -1662,7 +861,7 @@
       "home": "Vitória SC",
       "away": "Alverca",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1558702",
@@ -1671,7 +870,7 @@
       "home": "Gent",
       "away": "St. Truiden",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
     },
     {
       "id": "api-football:fixture:1575255",
@@ -1680,7 +879,7 @@
       "home": "Werder Bremen",
       "away": "Bayer Leverkusen",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1552252",
@@ -1689,7 +888,7 @@
       "home": "Ajax",
       "away": "Cambuur",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1557510",
@@ -1698,7 +897,7 @@
       "home": "Crystal Palace",
       "away": "Manchester United",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1550234",
@@ -1707,7 +906,7 @@
       "home": "Napoli",
       "away": "AC Milan",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1552854",
@@ -1716,7 +915,16 @@
       "home": "Lyon",
       "away": "Marseille",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:09.506363+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.867552+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570490",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-13T20:00:00+00:00",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1575567",
@@ -1725,7 +933,7 @@
       "home": "FC Porto",
       "away": "Estrela",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1584498",
@@ -1734,7 +942,7 @@
       "home": "Gaziantep FK",
       "away": "Beşiktaş",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1550227",
@@ -1743,7 +951,7 @@
       "home": "Atalanta",
       "away": "Genoa",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1550231",
@@ -1752,7 +960,7 @@
       "home": "Juventus",
       "away": "Monza",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1557512",
@@ -1761,7 +969,16 @@
       "home": "Hull City",
       "away": "Tottenham",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570487",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-14T20:00:00+00:00",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1575564",
@@ -1770,7 +987,7 @@
       "home": "Benfica",
       "away": "SC Braga",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1584502",
@@ -1779,7 +996,7 @@
       "home": "Amed",
       "away": "Göztepe",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1584507",
@@ -1788,7 +1005,7 @@
       "home": "Kasımpaşa",
       "away": "Fenerbahçe",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1550241",
@@ -1797,7 +1014,7 @@
       "home": "Frosinone",
       "away": "Lazio",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1552268",
@@ -1806,7 +1023,7 @@
       "home": "Telstar",
       "away": "Willem II",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1575257",
@@ -1815,7 +1032,7 @@
       "home": "Bayern München",
       "away": "Werder Bremen",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1550243",
@@ -1824,7 +1041,7 @@
       "home": "Lecce",
       "away": "Inter",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1558707",
@@ -1833,7 +1050,7 @@
       "home": "Antwerp",
       "away": "OH Leuven",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
     },
     {
       "id": "api-football:fixture:1563345",
@@ -1842,7 +1059,7 @@
       "home": "West Brom",
       "away": "Sheffield Utd",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1584508",
@@ -1851,7 +1068,7 @@
       "home": "Konyaspor",
       "away": "Eyüpspor",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1557519",
@@ -1860,7 +1077,7 @@
       "home": "Brentford",
       "away": "Newcastle",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1563335",
@@ -1869,7 +1086,7 @@
       "home": "Birmingham",
       "away": "West Ham",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563336",
@@ -1878,7 +1095,7 @@
       "home": "Bristol City",
       "away": "Cardiff",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563340",
@@ -1887,7 +1104,7 @@
       "home": "Millwall",
       "away": "Charlton",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563343",
@@ -1896,7 +1113,7 @@
       "home": "Swansea",
       "away": "Preston",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563344",
@@ -1905,7 +1122,16 @@
       "home": "Watford",
       "away": "Bolton",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570501",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-19T13:00:00+00:00",
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1584503",
@@ -1914,7 +1140,7 @@
       "home": "Başakşehir",
       "away": "Erzurumspor FK",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1550244",
@@ -1923,7 +1149,7 @@
       "home": "Sassuolo",
       "away": "Parma",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1575259",
@@ -1932,7 +1158,7 @@
       "home": "Bayer Leverkusen",
       "away": "Eintracht Frankfurt",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1575261",
@@ -1941,7 +1167,7 @@
       "home": "FC Augsburg",
       "away": "SC Paderborn 07",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1575264",
@@ -1950,7 +1176,7 @@
       "home": "SV Elversberg",
       "away": "Hamburger SV",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1575265",
@@ -1959,7 +1185,7 @@
       "home": "FSV Mainz 05",
       "away": "1. FC Köln",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1557518",
@@ -1968,7 +1194,7 @@
       "home": "Bournemouth",
       "away": "Coventry",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1557522",
@@ -1977,7 +1203,7 @@
       "home": "Leeds",
       "away": "Fulham",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1557524",
@@ -1986,7 +1212,7 @@
       "home": "Manchester City",
       "away": "Hull City",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1558708",
@@ -1995,7 +1221,7 @@
       "home": "SK Beveren",
       "away": "KV Mechelen",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
     },
     {
       "id": "api-football:fixture:1563337",
@@ -2004,7 +1230,7 @@
       "home": "Burnley",
       "away": "Stoke City",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563338",
@@ -2013,7 +1239,7 @@
       "home": "Derby",
       "away": "Lincoln",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563339",
@@ -2022,7 +1248,7 @@
       "home": "Middlesbrough",
       "away": "Portsmouth",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563341",
@@ -2031,7 +1257,7 @@
       "home": "Norwich",
       "away": "Wolves",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563342",
@@ -2040,7 +1266,7 @@
       "home": "Southampton",
       "away": "Blackburn",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
     },
     {
       "id": "api-football:fixture:1563346",
@@ -2049,7 +1275,16 @@
       "home": "Wrexham",
       "away": "QPR",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.021170+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570502",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-19T15:15:00+00:00",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1552262",
@@ -2058,7 +1293,7 @@
       "home": "Excelsior",
       "away": "AZ Alkmaar",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1584505",
@@ -2067,7 +1302,7 @@
       "home": "Galatasaray",
       "away": "Alanyaspor",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1550237",
@@ -2076,7 +1311,7 @@
       "home": "AC Milan",
       "away": "Como",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1558709",
@@ -2085,7 +1320,7 @@
       "home": "Cercle Brugge",
       "away": "Zulte Waregem",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
     },
     {
       "id": "api-football:fixture:1557523",
@@ -2094,7 +1329,16 @@
       "home": "Liverpool",
       "away": "Tottenham",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570499",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-19T17:30:00+00:00",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1575258",
@@ -2103,7 +1347,7 @@
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1552267",
@@ -2112,7 +1356,7 @@
       "home": "Fortuna Sittard",
       "away": "Sparta Rotterdam",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1550238",
@@ -2121,7 +1365,7 @@
       "home": "AS Roma",
       "away": "Juventus",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1558710",
@@ -2130,7 +1374,7 @@
       "home": "Charleroi",
       "away": "Genk",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
     },
     {
       "id": "api-football:fixture:1558711",
@@ -2139,7 +1383,7 @@
       "home": "Lommel United",
       "away": "RAAL La Louvière",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
     },
     {
       "id": "api-football:fixture:1552269",
@@ -2148,7 +1392,16 @@
       "home": "Utrecht",
       "away": "Heerenveen",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570495",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-19T20:00:00+00:00",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1584506",
@@ -2157,7 +1410,7 @@
       "home": "Gençlerbirliği S.K.",
       "away": "Çorum FK",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1552265",
@@ -2166,7 +1419,7 @@
       "home": "NEC Nijmegen",
       "away": "ADO Den Haag",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1550240",
@@ -2175,7 +1428,7 @@
       "home": "Fiorentina",
       "away": "Bologna",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1558713",
@@ -2184,7 +1437,16 @@
       "home": "Standard Liege",
       "away": "Anderlecht",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570500",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-20T13:00:00+00:00",
+      "home": "Rayo Vallecano",
+      "away": "Malaga",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1584509",
@@ -2193,7 +1455,7 @@
       "home": "Samsunspor",
       "away": "Gaziantep FK",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1552261",
@@ -2202,7 +1464,7 @@
       "home": "Cambuur",
       "away": "Groningen",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1552263",
@@ -2211,7 +1473,7 @@
       "home": "Feyenoord",
       "away": "Twente",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1550245",
@@ -2220,7 +1482,7 @@
       "home": "Torino",
       "away": "Cagliari",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1550246",
@@ -2229,7 +1491,7 @@
       "home": "Venezia",
       "away": "Monza",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1557520",
@@ -2238,7 +1500,7 @@
       "home": "Brighton",
       "away": "Ipswich",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1557525",
@@ -2247,7 +1509,7 @@
       "home": "Nottingham Forest",
       "away": "Everton",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1557526",
@@ -2256,7 +1518,7 @@
       "home": "Sunderland",
       "away": "Crystal Palace",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1575260",
@@ -2265,7 +1527,7 @@
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1558714",
@@ -2274,7 +1536,16 @@
       "home": "St. Truiden",
       "away": "Kortrijk",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570496",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-20T15:15:00+00:00",
+      "home": "Celta Vigo",
+      "away": "Atletico Madrid",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1552264",
@@ -2283,97 +1554,7 @@
       "home": "GO Ahead Eagles",
       "away": "Ajax",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570493",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-20T16:00:00+00:00",
-      "home": "Alaves",
-      "away": "Elche",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570494",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-20T16:00:00+00:00",
-      "home": "Athletic Club",
-      "away": "Real Betis",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570495",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-20T16:00:00+00:00",
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570496",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-20T16:00:00+00:00",
-      "home": "Celta Vigo",
-      "away": "Atletico Madrid",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570497",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-20T16:00:00+00:00",
-      "home": "Deportivo La Coruna",
-      "away": "Real Madrid",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570498",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-20T16:00:00+00:00",
-      "home": "Getafe",
-      "away": "Levante",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570499",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-20T16:00:00+00:00",
-      "home": "Osasuna",
-      "away": "Villarreal",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570500",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-20T16:00:00+00:00",
-      "home": "Rayo Vallecano",
-      "away": "Malaga",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570501",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-20T16:00:00+00:00",
-      "home": "Sevilla",
-      "away": "Racing Santander",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
-    },
-    {
-      "id": "api-football:fixture:1570502",
-      "league": "laliga",
-      "kickoff_utc": "2026-12-20T16:00:00+00:00",
-      "home": "Valencia",
-      "away": "Espanyol",
-      "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:06.831176+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1575572",
@@ -2382,7 +1563,7 @@
       "home": "Alverca",
       "away": "GIL Vicente",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1575573",
@@ -2391,7 +1572,7 @@
       "home": "Arouca",
       "away": "Casa Pia",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1575574",
@@ -2400,7 +1581,7 @@
       "home": "SC Braga",
       "away": "Academico Viseu",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1575575",
@@ -2409,7 +1590,7 @@
       "home": "Estrela",
       "away": "Maritimo",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1575576",
@@ -2418,7 +1599,7 @@
       "home": "Famalicao",
       "away": "FC Porto",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1575577",
@@ -2427,7 +1608,7 @@
       "home": "Nacional",
       "away": "Moreirense",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1575578",
@@ -2436,7 +1617,7 @@
       "home": "Rio Ave",
       "away": "Benfica",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1575579",
@@ -2445,7 +1626,7 @@
       "home": "Santa Clara",
       "away": "Vitória SC",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1575580",
@@ -2454,7 +1635,7 @@
       "home": "Sporting CP",
       "away": "Estoril",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:11.248757+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
     },
     {
       "id": "api-football:fixture:1584504",
@@ -2463,7 +1644,7 @@
       "home": "Beşiktaş",
       "away": "Rizespor",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1557517",
@@ -2472,7 +1653,7 @@
       "home": "Arsenal",
       "away": "Manchester United",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     },
     {
       "id": "api-football:fixture:1575262",
@@ -2481,7 +1662,7 @@
       "home": "Union Berlin",
       "away": "1899 Hoffenheim",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1550242",
@@ -2490,7 +1671,7 @@
       "home": "Genoa",
       "away": "Udinese",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
     },
     {
       "id": "api-football:fixture:1558712",
@@ -2499,7 +1680,25 @@
       "home": "Union St. Gilloise",
       "away": "Club Brugge KV",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570493",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-20T17:30:00+00:00",
+      "home": "Alaves",
+      "away": "Elche",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570498",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-20T17:30:00+00:00",
+      "home": "Getafe",
+      "away": "Levante",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1558715",
@@ -2508,7 +1707,7 @@
       "home": "KVC Westerlo",
       "away": "Gent",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:12.660956+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
     },
     {
       "id": "api-football:fixture:1575263",
@@ -2517,7 +1716,7 @@
       "home": "FC Schalke 04",
       "away": "Borussia Mönchengladbach",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:08.800300+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:07.166128+00:00"
     },
     {
       "id": "api-football:fixture:1552266",
@@ -2526,7 +1725,7 @@
       "home": "PSV Eindhoven",
       "away": "PEC Zwolle",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:10.557792+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:08.548205+00:00"
     },
     {
       "id": "api-football:fixture:1550239",
@@ -2535,7 +1734,16 @@
       "home": "Atalanta",
       "away": "Napoli",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:07.519260+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:05.931776+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570497",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-20T20:00:00+00:00",
+      "home": "Deportivo La Coruna",
+      "away": "Real Madrid",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
     },
     {
       "id": "api-football:fixture:1584510",
@@ -2544,7 +1752,7 @@
       "home": "Trabzonspor",
       "away": "Kocaelispor",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:04.511662+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:03.400538+00:00"
     },
     {
       "id": "api-football:fixture:1557521",
@@ -2553,7 +1761,376 @@
       "home": "Chelsea",
       "away": "Aston Villa",
       "status": "NS",
-      "source_observed_at_utc": "2026-12-03T17:00:05.608750+00:00"
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1570494",
+      "league": "laliga",
+      "kickoff_utc": "2026-12-21T20:00:00+00:00",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:05.182254+00:00"
+    },
+    {
+      "id": "api-football:fixture:1557527",
+      "league": "premier",
+      "kickoff_utc": "2026-12-26T12:30:00+00:00",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1558717",
+      "league": "jupiler",
+      "kickoff_utc": "2026-12-26T12:30:00+00:00",
+      "home": "Club Brugge KV",
+      "away": "Charleroi",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1563348",
+      "league": "championship",
+      "kickoff_utc": "2026-12-26T12:30:00+00:00",
+      "home": "Bolton",
+      "away": "Burnley",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1563355",
+      "league": "championship",
+      "kickoff_utc": "2026-12-26T12:30:00+00:00",
+      "home": "Sheffield Utd",
+      "away": "Middlesbrough",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1557530",
+      "league": "premier",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Everton",
+      "away": "Sunderland",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1557531",
+      "league": "premier",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Fulham",
+      "away": "Brighton",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1557533",
+      "league": "premier",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Ipswich",
+      "away": "Brentford",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1557536",
+      "league": "premier",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1558720",
+      "league": "jupiler",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Kortrijk",
+      "away": "Cercle Brugge",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1563347",
+      "league": "championship",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Blackburn",
+      "away": "Birmingham",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1563349",
+      "league": "championship",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Cardiff",
+      "away": "Millwall",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1563350",
+      "league": "championship",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Charlton",
+      "away": "Southampton",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1563351",
+      "league": "championship",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Lincoln",
+      "away": "West Brom",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1563352",
+      "league": "championship",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Portsmouth",
+      "away": "Watford",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1563353",
+      "league": "championship",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Preston",
+      "away": "Derby",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1563354",
+      "league": "championship",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "QPR",
+      "away": "Bristol City",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1563356",
+      "league": "championship",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Stoke City",
+      "away": "Wrexham",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1563357",
+      "league": "championship",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "West Ham",
+      "away": "Norwich",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1563358",
+      "league": "championship",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Wolves",
+      "away": "Swansea",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:10.367095+00:00"
+    },
+    {
+      "id": "api-football:fixture:1558722",
+      "league": "jupiler",
+      "kickoff_utc": "2026-12-26T17:15:00+00:00",
+      "home": "OH Leuven",
+      "away": "KVC Westerlo",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1557532",
+      "league": "premier",
+      "kickoff_utc": "2026-12-26T17:30:00+00:00",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1558723",
+      "league": "jupiler",
+      "kickoff_utc": "2026-12-26T19:45:00+00:00",
+      "home": "RAAL La Louvière",
+      "away": "SK Beveren",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1558724",
+      "league": "jupiler",
+      "kickoff_utc": "2026-12-26T19:45:00+00:00",
+      "home": "Standard Liege",
+      "away": "Union St. Gilloise",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1557535",
+      "league": "premier",
+      "kickoff_utc": "2026-12-26T20:00:00+00:00",
+      "home": "Newcastle",
+      "away": "Manchester City",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1558716",
+      "league": "jupiler",
+      "kickoff_utc": "2026-12-27T12:30:00+00:00",
+      "home": "Anderlecht",
+      "away": "St. Truiden",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1557528",
+      "league": "premier",
+      "kickoff_utc": "2026-12-27T14:00:00+00:00",
+      "home": "Coventry",
+      "away": "Chelsea",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1558718",
+      "league": "jupiler",
+      "kickoff_utc": "2026-12-27T15:00:00+00:00",
+      "home": "Genk",
+      "away": "Lommel United",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1575581",
+      "league": "primeira",
+      "kickoff_utc": "2026-12-27T16:00:00+00:00",
+      "home": "Benfica",
+      "away": "Sporting CP",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
+    },
+    {
+      "id": "api-football:fixture:1575582",
+      "league": "primeira",
+      "kickoff_utc": "2026-12-27T16:00:00+00:00",
+      "home": "Casa Pia",
+      "away": "Famalicao",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
+    },
+    {
+      "id": "api-football:fixture:1575583",
+      "league": "primeira",
+      "kickoff_utc": "2026-12-27T16:00:00+00:00",
+      "home": "Estoril",
+      "away": "Alverca",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
+    },
+    {
+      "id": "api-football:fixture:1575584",
+      "league": "primeira",
+      "kickoff_utc": "2026-12-27T16:00:00+00:00",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
+    },
+    {
+      "id": "api-football:fixture:1575585",
+      "league": "primeira",
+      "kickoff_utc": "2026-12-27T16:00:00+00:00",
+      "home": "GIL Vicente",
+      "away": "Arouca",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
+    },
+    {
+      "id": "api-football:fixture:1575586",
+      "league": "primeira",
+      "kickoff_utc": "2026-12-27T16:00:00+00:00",
+      "home": "Maritimo",
+      "away": "SC Braga",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
+    },
+    {
+      "id": "api-football:fixture:1575587",
+      "league": "primeira",
+      "kickoff_utc": "2026-12-27T16:00:00+00:00",
+      "home": "Moreirense",
+      "away": "Academico Viseu",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
+    },
+    {
+      "id": "api-football:fixture:1575588",
+      "league": "primeira",
+      "kickoff_utc": "2026-12-27T16:00:00+00:00",
+      "home": "Santa Clara",
+      "away": "Estrela",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
+    },
+    {
+      "id": "api-football:fixture:1575589",
+      "league": "primeira",
+      "kickoff_utc": "2026-12-27T16:00:00+00:00",
+      "home": "Vitória SC",
+      "away": "Rio Ave",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:09.427126+00:00"
+    },
+    {
+      "id": "api-football:fixture:1557534",
+      "league": "premier",
+      "kickoff_utc": "2026-12-27T16:30:00+00:00",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
+    },
+    {
+      "id": "api-football:fixture:1558719",
+      "league": "jupiler",
+      "kickoff_utc": "2026-12-27T17:30:00+00:00",
+      "home": "Gent",
+      "away": "Antwerp",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1558721",
+      "league": "jupiler",
+      "kickoff_utc": "2026-12-27T18:15:00+00:00",
+      "home": "KV Mechelen",
+      "away": "Zulte Waregem",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:11.014850+00:00"
+    },
+    {
+      "id": "api-football:fixture:1557529",
+      "league": "premier",
+      "kickoff_utc": "2026-12-27T19:00:00+00:00",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "status": "NS",
+      "source_observed_at_utc": "2026-12-08T17:00:04.418054+00:00"
     }
   ]
 }
